@@ -4,4 +4,4 @@
 
 ## @orbit-ui/react-date-range-picker
 - Added an initialVisibleMonth property
-- Fix the first visible month selection algo to prevent selecting the previous month if it's also block
+- Fix the first visible month selection algo to prevent selecting the previous month if it's also blocked
