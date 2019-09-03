@@ -1,6 +1,6 @@
 ## @orbit-ui/semantic-ui-theme
-- Arrimage de la couleur de bordure (standard et hover/focus) du search-input et du date picker.
-- Le default text colour est maintenant marine500
+- search-input and date picker are now sharing the same border colour (standard and hover/focus).
+- The theme default text colour is now marine500
 
 ## @orbit-ui/react-date-range-picker
 - Added an initialVisibleMonth property
