@@ -6,7 +6,7 @@
 
 - Preset icon, arrows and month names are now marine-500
 - Spacing adjustment between preset icon and presets
-- Added an `allowClear` property defaulted to `true`
+- Added an `allowClear` property with the default value `true`
 
 ## @orbit-ui/tachyons [breaking change]
 
