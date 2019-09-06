@@ -1,8 +1,8 @@
-## @orbit-ui/react-search-input
+## @orbit-ui/react-search-input [patch]
 
 - Fix RemoteSearchInput `defaultResultsFetcher` `requestOptions` object is not passed properly to the fetch API.
 
-## @orbit-ui/react-date-range-picker
+## @orbit-ui/react-date-range-picker [feat]
 
 - Preset icon, arrows and month names are now marine-500
 - Spacing adjustment between preset icon and presets
