@@ -8,6 +8,7 @@
 - Spacing adjustment between preset icon and presets
 - Added an `allowClear` property with the default value `true`
 - Added `ANCHOR_CENTER` directions
+- Added an `anchorOffset` property
 
 ## @orbit-ui/tachyons [breaking change]
 
