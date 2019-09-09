@@ -10,6 +10,11 @@
 - Added `ANCHOR_CENTER` directions
 - Added an `anchorOffset` property
 
+## @orbit-ui/semantic-ui-theme [patch]
+
+- Added a border of 2px to disabled radios
+- Disabled but checked radios are now primary-100 
+
 ## @orbit-ui/tachyons [breaking change]
 
 - Line height scale is on par with the design system (lh2 -> lh3, lh3 -> lh4, lh4 -> lh6)
