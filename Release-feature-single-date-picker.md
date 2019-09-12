@@ -1,0 +1,29 @@
+## Package rename
+
+- @orbit-ui/date-range-picker has been renamed to @orbit-ui/date-picker
+
+## @orbit-ui/date-picker (1.0.0)
+
+- Added 2 new components: `SingleDatePicker` & `InlineSingleDatePicker`
+- `anchorDirection` and `anchorOffsets` has been renamed to `position` and `offsets`
+- DIRECTIONS constants has been replaced by POSITIONS constants
+
+```
+ANCHOR_LEFT,
+ANCHOR_RIGHT,
+ANCHOR_CENTER,
+OPEN_DOWN,
+OPEN_UP
+```
+
+TO
+
+```
+TOP_LEFT
+TOP_RIGHT
+TOP_CENTER
+BOTTOM_LEFT
+BOTTOM_RIGHT
+BOTTOM_CENTER
+```
+
