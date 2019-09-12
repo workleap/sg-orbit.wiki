@@ -2,6 +2,7 @@
 
 - Fix: RemoteSearchInput `defaultResultsFetcher` `requestOptions` object is not passed properly to the fetch API.
 - Fix: A null ref error occurs when trying to focus the search input when the component was show / hide quickly.
+- Fix: https://github.com/gsoft-inc/sg-orbit/issues/5
 
 ## @orbit-ui/react-date-range-picker [feat]
 
