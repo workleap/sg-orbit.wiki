@@ -27,3 +27,4 @@ BOTTOM_RIGHT
 BOTTOM_CENTER
 ```
 
+- Added white background where needed in order to get ready for the holy dark theme
