@@ -29,6 +29,10 @@ BOTTOM_CENTER
 
 - Added white backgrounds where needed in order to get ready for the holy dark theme
 
+## @orbit-ui/semantic-ui-theme [patch]
+
+- Updated colors to support a dark theme
+
 ## @orbit-ui/icons [break]
 
 - Calendar icons has been removed from the packages since it's very specific to the date pickers
