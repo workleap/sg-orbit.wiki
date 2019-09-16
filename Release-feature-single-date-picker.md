@@ -2,7 +2,7 @@
 
 - @orbit-ui/date-range-picker has been renamed to @orbit-ui/date-picker
 
-## @orbit-ui/date-picker (1.0.0)
+## @orbit-ui/date-picker [new]
 
 - Added 2 new components: `SingleDatePicker` & `InlineSingleDatePicker`
 - `anchorDirection` and `anchorOffsets` has been renamed to `position` and `offsets`
@@ -28,3 +28,7 @@ BOTTOM_CENTER
 ```
 
 - Added white backgrounds where needed in order to get ready for the holy dark theme
+
+## @orbit-ui/icons [break]
+
+- Calendar icons has been removed from the packages since it's very specific to the date pickers
