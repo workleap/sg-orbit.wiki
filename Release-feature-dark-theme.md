@@ -4,4 +4,4 @@
 
 ## Foundation
 
-- Added a theme notion to marine / cloud and white. These colour are now referring to *-_theme_-_weight_
+- Added a theme notion to marine / cloud and white. These colour are now referring to colour-name*-_theme_-_weight_
