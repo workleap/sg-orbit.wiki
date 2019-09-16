@@ -33,6 +33,10 @@ BOTTOM_CENTER
 
 - The popup now support react portals: https://reactjs.org/docs/portals.html 
 
+## @orbit-ui/react-components-shared [feat]
+
+- Added the `useHandlerProxy` utility function,
+
 ## @orbit-ui/semantic-ui-theme [patch]
 
 - Updated colors to support a dark theme
