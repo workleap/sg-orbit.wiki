@@ -6,5 +6,6 @@
 
 @orbit-ui/tachyons
 
-- fixed a bug where primary hover classes (hover-primary-*) were not applying the font color on focus
-- fixed a bug where primary hover classes (hover-primary-*) were not applying the background color on focus
+- fixed a bug where primary hover classes (hover-primary-*) were not applying the font colour on focus
+- fixed a bug where background hover classes (hover-bg-*) were not applying the background colour on focus
+- fixed a bug where fill hover classes (hover-fill-*) were not applying the fill colour on focus
