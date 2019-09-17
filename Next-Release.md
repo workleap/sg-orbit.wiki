@@ -1,10 +1,10 @@
-@orbit-ui/date-range-picker
+## @orbit-ui/date-range-picker [patch] 
 
 - date range picker's input zone has a pointer when hovered
 - date range picker's input zone has a border and placeholder colour change when hovered
 - single date picker's input zone has a pointer when hovered
 
-@orbit-ui/tachyons
+## @orbit-ui/tachyons [patch]
 
 - fixed a bug where primary hover classes (hover-primary-*) were not applying the font colour on focus
 - fixed a bug where background hover classes (hover-bg-*) were not applying the background colour on focus
