@@ -3,7 +3,7 @@
 - date range picker's input zone has a pointer when hovered
 - date range picker's input zone has a border and placeholder colour change when hovered
 - single date picker's input zone has a pointer when hovered
-- inline single date picker has a border when hovered or focused
+- inline single date picker has a border bottom when hovered or focused
 
 ## @orbit-ui/tachyons [patch]
 
