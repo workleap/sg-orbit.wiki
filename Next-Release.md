@@ -1,3 +1,11 @@
+## @orbit-ui/react [feature]
+
+- Bump to semantic-ui-react 0.88.1
+
 ## @orbit-ui/icons [feature]
 
 - Info icon is making an entry
+
+## @orbit-ui/react-multi-select [patch]
+
+- Monkey patch the Semantic UI React dropdown of version >= 0.88.1 to support space in search input
