@@ -13,3 +13,7 @@
 - Open the dropdown when the trigger is focused and the "space" key is down.
 
 - When the dropdown close, the trigger is automatically focus.
+
+## @orbit-ui/react-search-input [patch]
+
+- Tab support was broke. When the input was tab, it was impossible to "tab out"
