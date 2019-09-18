@@ -8,4 +8,4 @@
 
 ## @orbit-ui/react-multi-select [patch]
 
-- Monkey patch the Semantic UI React dropdown of version >= 0.88.1 to support space in search input
+- Monkey patch the Semantic UI React dropdown of version >= 0.88.1 to support space in search input for our [Search-In-Menu](https://react.semantic-ui.com/modules/dropdown/#types-search-in-menu) scenario.
