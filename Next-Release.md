@@ -9,3 +9,7 @@
 ## @orbit-ui/react-multi-select [patch]
 
 - Monkey patch the Semantic UI React dropdown of version >= 0.88.1 to support space in search input for our [Search-In-Menu](https://react.semantic-ui.com/modules/dropdown/#types-search-in-menu) scenario.
+
+- Open the dropdown when the trigger is focused and the "space" key is down.
+
+- When the dropdown close, the trigger is automatically focus.
