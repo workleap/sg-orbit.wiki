@@ -26,6 +26,7 @@
 - Renamed ClearIcon to CancelIcon
 - Renamed ArrowIcon to ChevronIcon
 - Added ArrowOutlineIcon
+- Added CheckmarkIcon
 
 ## @orbit-ui/react-date-picker [patch]
 
