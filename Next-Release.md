@@ -2,10 +2,6 @@
 
 - Bump to semantic-ui-react 0.88.1
 
-## @orbit-ui/icons [feature]
-
-- Info icon is making an entry
-
 ## @orbit-ui/react-multi-select [patch]
 
 - Monkey patch the Semantic UI React dropdown of version >= 0.88.1 to support space in search input for our [Search-In-Menu](https://react.semantic-ui.com/modules/dropdown/#types-search-in-menu) scenario.
@@ -27,6 +23,7 @@
 - Renamed ArrowIcon to ChevronIcon
 - Added ArrowOutlineIcon
 - Added CheckmarkIcon
+- Added InfoIcon
 
 ## @orbit-ui/react-date-picker [patch]
 
