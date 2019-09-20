@@ -14,6 +14,8 @@
 
 - When the dropdown close, the trigger is automatically focus.
 
+- Renamed ClearIcon to CancelIcon
+
 ## @orbit-ui/react-search-input [patch]
 
 - Tab support was broke. When the input was tab, it was impossible to "tab out"
@@ -26,9 +28,5 @@
 - Added ArrowOutlineIcon
 
 ## @orbit-ui/react-date-picker [patch]
-
-- Renamed ClearIcon to CancelIcon
-
-## @orbit-ui/react-multi-select [patch]
 
 - Renamed ClearIcon to CancelIcon
