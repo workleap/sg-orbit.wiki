@@ -17,3 +17,18 @@
 ## @orbit-ui/react-search-input [patch]
 
 - Tab support was broke. When the input was tab, it was impossible to "tab out"
+
+## @orbit-ui/icons [breaking]
+
+- Removed component specific icons
+- Renamed ClearIcon to CancelIcon
+- Renamed ArrowIcon to ChevronIcon
+- Added ArrowOutlineIcon
+
+## @orbit-ui/react-date-picker [patch]
+
+- Renamed ClearIcon to CancelIcon
+
+## @orbit-ui/react-multi-select [patch]
+
+- Renamed ClearIcon to CancelIcon
