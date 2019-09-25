@@ -2,4 +2,4 @@
 
 - Internal changes, added test ids to the multi-select component to facilitate interaction tests.
 - MultiSelectDropdown now bind is global events in `componentDidMount` and in `componentDidUpdate` when the `open` props value is updated
-- Updated how to search input is autofocus after the dropdown is open
+- Updated how the search input is autofocus after the dropdown is open
