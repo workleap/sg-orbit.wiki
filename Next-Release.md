@@ -1,4 +1,4 @@
- ## @orbit-ui/react-multi-select
+ ## @orbit-ui/react-multi-select [patch]
 
 - Internal changes, added test ids to the multi-select components to facilitate interaction tests.
 - MultiSelectDropdown now bind is global events in `componentDidMount` and in `componentDidUpdate` when the `open` props value is updated
