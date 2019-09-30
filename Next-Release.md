@@ -7,3 +7,6 @@
  ## @orbit-ui/react-date-picker [major]
 
 - Bump the [react-dates](https://www.npmjs.com/package/react-dates) dependency to 21.1.0
+
+ ## @orbit-ui/tachyons [patch]
+- Box Shadow 4 was not rendering anymore, making every shadow-4 elements shadowless
