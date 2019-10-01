@@ -5,4 +5,4 @@
 ## @orbit-ui/react-search-input [patch]
 
 - Internal changes, added test ids to the `<SearchInput />` component to facilitate interaction tests.
-- The `event` is now provided as the first argument of the `<SearchInput />` `onSearch` handler
+- The `event` that caused the search is now provided as the first argument of the `<SearchInput />` `onSearch` handler.
