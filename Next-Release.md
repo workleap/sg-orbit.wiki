@@ -11,7 +11,7 @@
 
 ## @orbit-ui/react-search-input [patch]
 
-- Internal changes, added test ids to the `<SearchInput />` component to facilitate interaction tests.
+- Internal changes, added test ids to the `<SearchInputController />` component to facilitate interaction tests.
 - The `event` that caused the search is now provided as the first argument of the `<SearchInput />` `onSearch` handler.
 
  ## @orbit-ui/tachyons [patch]
