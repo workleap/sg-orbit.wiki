@@ -16,4 +16,9 @@
 - When a remote call fail, `<RemoteSearchInput />` will show the no results message instead of throwing an exception.
 
  ## @orbit-ui/tachyons [patch]
+
 - Box Shadow 4 was not rendering anymore, making every shadow-4 elements shadowless
+
+ ## @orbit-ui/semantic-ui-theme [patch]
+
+- Message component dismiss icon hover colour adjustment
