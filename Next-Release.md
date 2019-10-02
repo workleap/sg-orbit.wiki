@@ -15,10 +15,14 @@
 - The `event` that caused the search is now provided as the first argument of the `<SearchInput />` `onSearch` handler.
 - When a remote call fail, `<RemoteSearchInput />` will show the no results message instead of throwing an exception.
 
- ## @orbit-ui/tachyons [patch]
+## @orbit-ui/tachyons [patch]
 
 - Box Shadow 4 was not rendering anymore, making every shadow-4 elements shadowless
 
- ## @orbit-ui/semantic-ui-theme [patch]
+## @orbit-ui/semantic-ui-theme [patch]
 
 - Message component dismiss icon hover colour adjustment
+
+## @orbit-ui/date-range-picker [patch]
+
+- Fixed a regression where hovering the disabled date range picker would show an hover state
