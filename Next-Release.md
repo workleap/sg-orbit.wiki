@@ -8,6 +8,7 @@
  ## @orbit-ui/react-date-picker [major]
 
 - Bump the [react-dates](https://www.npmjs.com/package/react-dates) dependency to 21.1.0
+- Fixed a regression where hovering the disabled date range picker would show an hover state
 
 ## @orbit-ui/react-search-input [patch]
 
@@ -22,7 +23,3 @@
 ## @orbit-ui/semantic-ui-theme [patch]
 
 - Message component dismiss icon hover colour adjustment
-
-## @orbit-ui/date-range-picker [patch]
-
-- Fixed a regression where hovering the disabled date range picker would show an hover state
