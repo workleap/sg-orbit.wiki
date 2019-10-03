@@ -4,6 +4,7 @@
 - MultiSelectDropdown now bind is global events in `componentDidMount` and in `componentDidUpdate` when the `open` props value is updated
 - Updated how the search input is autofocus after the dropdown is open
 - The trigger button now have a `disabled` attribute when the component is disabled
+- The dropdown now close when he is "tab out"
 
  ## @orbit-ui/react-date-picker [major]
 
