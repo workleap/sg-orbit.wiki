@@ -1,8 +1,8 @@
 ## @orbit-ui/react-date-picker [minor]
 
-- The date picker close on blur
+- The date pickers close on blur
 - When a date picker close, the input is focused
-- When disabled, a date picker can have tab focus
+- When disabled, a date picker can have focus
 
 ## @orbit-ui/react-components-shared [minor]
 
