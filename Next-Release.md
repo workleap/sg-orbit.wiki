@@ -10,12 +10,20 @@
 
 - Bump the [react-dates](https://www.npmjs.com/package/react-dates) dependency to 21.1.0
 - Fixed a regression where hovering the disabled date range picker would show an hover state
+- The date pickers close on blur
+- When a date picker close, the input is focused
+- When disabled, a date picker can have focus
 
 ## @orbit-ui/react-search-input [patch]
 
 - Internal changes, added test ids to the `<SearchInputController />` component to facilitate interaction tests.
 - The `event` that caused the search is now provided as the first argument of the `<SearchInput />` `onSearch` handler.
 - When a remote call fail, `<RemoteSearchInput />` will show the no results message instead of throwing an exception.
+
+## @orbit-ui/react-components-shared [minor]
+
+- The `useHandlerProxy` utility function now accept an `optional` parameter default to true.
+- Added the `DOMEventListener` component to subscribe / unsuscribe to global DOM events
 
 ## @orbit-ui/tachyons [patch]
 
