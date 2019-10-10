@@ -8,11 +8,12 @@
 
  ## @orbit-ui/react-date-picker [major]
 
-- Bump the [react-dates](https://www.npmjs.com/package/react-dates) dependency to 21.1.0
+- Bump the [react-dates](https://www.npmjs.com/package/react-dates) dependency to 21.2.0
 - Fixed a regression where hovering the disabled date range picker would show an hover state
 - The date pickers close on blur
 - When a date picker close, the input is focused
 - When disabled, a date picker can have focus
+- The [ResizeObserver](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver) is now used to calculate the height of the input.
 
 ## @orbit-ui/react-search-input [patch]
 
