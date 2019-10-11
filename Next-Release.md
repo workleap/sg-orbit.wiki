@@ -20,6 +20,7 @@
 - Internal changes, added test ids to the `<SearchInputController />` component to facilitate interaction tests.
 - The `event` that caused the search is now provided as the first argument of the `<SearchInput />` `onSearch` handler.
 - When a remote call fail, `<RemoteSearchInput />` will show the no results message instead of throwing an exception.
+- Added `closeOnBlur` and `closeOnOutsideClick` props
 
 ## @orbit-ui/react-components-shared [minor]
 
