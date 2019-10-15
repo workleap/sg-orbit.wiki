@@ -27,6 +27,10 @@
 - The `useHandlerProxy` utility function now accept an `optional` parameter default to true.
 - Added the `DOMEventListener` component to subscribe / unsuscribe to global DOM events
 
+## @orbit-ui/popup [major]
+
+- Full rewrite
+
 ## @orbit-ui/tachyons [patch]
 
 - Box Shadow 4 was not rendering anymore, making every shadow-4 elements shadowless
