@@ -6,4 +6,5 @@
 ## @orbit-ui/react-buttons [new]
 
 - All `<Button />` should now use this package instead of "semantic-ui-react".
-- Support a `naked` button
+- Added support for `naked` button
+- Added `ghost` prop instead of specifying manually a CSS class
