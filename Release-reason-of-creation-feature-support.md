@@ -2,6 +2,7 @@
 
 - Nested `<Icon />` are not supported anymore, use a SVG icon.
 - To render a tag you must now specify the [tag](https://react.semantic-ui.com/elements/label/#types-tag) modifier of a `<Label />` component (e.g. `<Label tag></Label/>`).
+- Fluid button display will not change to `block` anymore. It will keep the default button display e.g. `flex`.
 
 ## @orbit-ui/react-buttons [new]
 
