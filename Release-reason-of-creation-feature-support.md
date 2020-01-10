@@ -5,6 +5,7 @@
 - Fluid button will not be `display: block` anymore. It will keep the default button display e.g. `display: flex`.
 - Button are now `justify-content: center` by default.
 - Tiny label is now `24px` in height, mini is the `16px`.
+- Fixed a bug where medium labels with icons were not 40px.
 
 ## @orbit-ui/react-buttons [new]
 
