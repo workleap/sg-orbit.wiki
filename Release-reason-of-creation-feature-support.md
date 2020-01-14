@@ -8,8 +8,12 @@
 - Fixed a bug where medium labels with icons were not 40px.
 - Mini labels in button lost their default right margin, in order to regain it the tag property must be set.
 
-## @orbit-ui/react-buttons [new]
+## @orbit-ui/react-button [new]
 
 - All `<Button />` should now use this package instead of "semantic-ui-react".
 - Added support for `naked` button. https://github.com/gsoft-inc/sg-orbit/issues/93
 - Added `ghost` prop instead of specifying manually a CSS class.
+
+## @orbit-ui/react-label [new]
+
+- All `<Label/>` should now use this package instead of "semantic-ui-react".
