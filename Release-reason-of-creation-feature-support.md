@@ -13,6 +13,7 @@
 - All `<Button />` should now use this package instead of "semantic-ui-react".
 - Added support for `naked` button. https://github.com/gsoft-inc/sg-orbit/issues/93
 - Added `ghost` prop instead of specifying manually a CSS class.
+- Added `label` prop to format a button to accept a nested label.
 
 ## @orbit-ui/react-label [new]
 
