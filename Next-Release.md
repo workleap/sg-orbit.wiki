@@ -11,6 +11,11 @@
 - Empty labels sizes have changed mini is `6px`, tiny is `8px`.
 - Basic labels border size is now `1px`.
 
+## @orbit-ui/react-date-picker [breaking]
+
+- Added a `size` prop with "tiny", "small", "medium" and "large" values. [#92](https://github.com/gsoft-inc/sg-orbit/issues/92)
+- In Apricot, the actual size of a default date-picker input is 48px, with this release, the default size is of the input becomes 40px. This means that all current DateRangePicker and SingleDatePicker (InlineSingleDatePicker is fine) in Apricot should have a "large" size.
+
 ## @orbit-ui/react-button [new]
 
 - All `<Button />` should now use this package instead of "semantic-ui-react".
@@ -22,8 +27,3 @@
 
 - All `<Label/>` should now use this package instead of "semantic-ui-react".
 - Added support for `naked` label. [#127](https://github.com/gsoft-inc/sg-orbit/issues/127)
-
-## @orbit-ui/react-date-picker [breaking]
-
-- Added a `size` prop with "tiny", "small", "medium" and "large" values. [#92](https://github.com/gsoft-inc/sg-orbit/issues/92)
-- In Apricot, the actual size of a default date-picker input is 48px, with this release, the default size is of the input becomes 40px. This means that all current DateRangePicker and SingleDatePicker (InlineSingleDatePicker is fine) in Apricot should have a "large" size.
