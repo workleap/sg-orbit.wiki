@@ -6,10 +6,10 @@
 - Button are now `justify-content: center` by default.
 - Fixed a bug where medium labels with icons were not 40px.
 - Labels now support multiple sizes [#96](https://github.com/gsoft-inc/sg-orbit/issues/96)
-- Tiny label is now `24px` in height, mini is the `16px`. [#96](https://github.com/gsoft-inc/sg-orbit/issues/96)
+- Tiny labels is now `24px` in height, mini is the `16px`. [#96](https://github.com/gsoft-inc/sg-orbit/issues/96)
 - Mini labels in button lost their default right margin, in order to regain it the tag property must be set.
 - Empty labels sizes have changed mini is `6px`, tiny is `8px`.
-- Basic label border size is now `1px`.
+- Basic labels border size is now `1px`.
 
 ## @orbit-ui/react-button [new]
 
