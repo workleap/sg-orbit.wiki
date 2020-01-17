@@ -8,6 +8,8 @@
 - Labels now support multiple sizes [#96](https://github.com/gsoft-inc/sg-orbit/issues/96)
 - Tiny label is now `24px` in height, mini is the `16px`. [#96](https://github.com/gsoft-inc/sg-orbit/issues/96)
 - Mini labels in button lost their default right margin, in order to regain it the tag property must be set.
+- Empty labels sizes have changed mini is `4px`, tiny is `8px`.
+- Basic border size is now `1px`.
 
 ## @orbit-ui/react-button [new]
 
