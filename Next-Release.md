@@ -28,3 +28,7 @@
 
 - All `<Label/>` should now use this package instead of "semantic-ui-react".
 - Added support for `naked` label. [#127](https://github.com/gsoft-inc/sg-orbit/issues/127)
+
+## @orbit-ui/foundation [minor]
+
+- Fix code linting
