@@ -10,6 +10,7 @@
 - Mini labels in button lost their default right margin, in order to regain it the tag property must be set.
 - Empty labels sizes have changed mini is `6px`, tiny is `8px`.
 - Basic labels border size is now `1px`.
+- Basic labels borders are not set using box-shadow [#127](https://github.com/gsoft-inc/sg-orbit/issues/127)
 
 ## @orbit-ui/react-date-picker [breaking]
 
