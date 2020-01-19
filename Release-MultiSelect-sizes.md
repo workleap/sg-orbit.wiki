@@ -9,4 +9,4 @@
 ## @orbit-ui/react-input [new]
 
 - All `<Input />` should now use this package instead of "semantic-ui-react".
-- Added a `transparent` prop. All input should use this instead of specifying `className="transparent"`
+- All input should use the `transparent` prop instead of specifying `className="transparent"`
