@@ -12,6 +12,7 @@
 ## @orbit-ui/react-date-picker [minor]
 
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
+- Right padding is now 8px for `tiny` and `small` size
 
 ## @orbit-ui/react-multi-select [minor]
 
