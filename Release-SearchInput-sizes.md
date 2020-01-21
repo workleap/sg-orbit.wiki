@@ -5,6 +5,8 @@
 ## @orbit-ui/react-search-input [breaking]
 
 - A search input is not fluid by default anymore. The `fluid` prop can be specified to have a fluid search input.
+- A `size` prop have been added.
+- The default height is now 40px. To have a height of 48px, you must specify `size="large"`
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
 
 ## @orbit-ui/react-date-picker [minor]
