@@ -15,11 +15,11 @@
 
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
 
-## @orbit-ui/react-button
+## @orbit-ui/react-button [patch]
 
 - Added support for `ref`
 
-## @orbit-ui/react-label
+## @orbit-ui/react-label [patch]
 
 - Added support for `ref`
 
