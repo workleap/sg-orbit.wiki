@@ -14,6 +14,7 @@
 
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
 - Right padding is now 8px for `tiny` and `small` size
+- Removed all `disabledIcon` props (not marking as breaking since it was not used)
 
 ## @orbit-ui/react-multi-select [minor]
 
