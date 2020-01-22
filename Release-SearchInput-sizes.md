@@ -1,12 +1,12 @@
 ## @orbit-ui/semantic-ui-theme [breaking]
 
-- The default height of an Input is now 40px. To have a height of 48px, you must specify `size="large"`.
+- The default height of an Input is now 40px. To have a height of 48px, you must specify `size="large"`. [121](https://github.com/gsoft-inc/sg-orbit/issues/121)
 
 ## @orbit-ui/react-search-input [breaking]
 
 - A search input is not fluid by default anymore. The `fluid` prop can be specified to have a fluid search input.
 - A `size` prop have been added.
-- The default height is now 40px. To have a height of 48px, you must specify `size="large"`
+- The default height is now 40px. To have a height of 48px, you must specify `size="large"` [122](https://github.com/gsoft-inc/sg-orbit/issues/122)
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
 - `icon` and `clearIcon` are now configurable
 
