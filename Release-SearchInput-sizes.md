@@ -8,6 +8,7 @@
 - A `size` prop have been added.
 - The default height is now 40px. To have a height of 48px, you must specify `size="large"`
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
+- `icon` and `clearIcon` are now configurable
 
 ## @orbit-ui/react-date-picker [minor]
 
