@@ -10,8 +10,9 @@
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
 - `icon` and `clearIcon` are now configurable
 
-## @orbit-ui/react-date-picker [minor]
+## @orbit-ui/react-date-picker [breaking]
 
+- DateRangePicker & SingleDatePicker are not fluid by default anymore. To have a fluid date picker you must specify the `fluid property`
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
 - Right padding is now 8px for `tiny` and `small` size
 - Removed all `disabledIcon` props (not marking as breaking since it was not used)
