@@ -17,9 +17,11 @@
 - Right padding is now 8px for `tiny` and `small` size
 - Removed all `disabledIcon` props (not marking as breaking since it was not used)
 
-## @orbit-ui/react-multi-select [minor]
+## @orbit-ui/react-multi-select [breaking]
 
 - Inner components are now imported from "@orbit-ui" instead of "semantic-ui-react".
+- Added support for `size`.
+- The default height is now 40px. To have a height of 48px, you must specify `size="large"` [#130](https://github.com/gsoft-inc/sg-orbit/issues/130)
 
 ## @orbit-ui/react-button [patch]
 
