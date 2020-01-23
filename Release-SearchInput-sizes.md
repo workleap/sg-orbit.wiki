@@ -42,4 +42,4 @@
 
 ## @orbit-ui/icons [breaking]
 
-- Removed the `<CancelIcon />`, use <CloseIcon /> instead.
+- Removed the `<CancelIcon />`, use `<CloseIcon />` instead.
