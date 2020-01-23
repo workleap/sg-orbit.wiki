@@ -39,3 +39,7 @@
 
 - All `<Input />` should now use this package instead of "semantic-ui-react".
 - All inputs should use the `transparent` prop instead of specifying `className="transparent"`
+
+## @orbit-ui/icons [breaking]
+
+- Removed the `<CancelIcon />`, use <CloseIcon /> instead.
