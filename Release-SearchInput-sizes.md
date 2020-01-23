@@ -1,6 +1,7 @@
 ## @orbit-ui/semantic-ui-theme [breaking]
 
 - The default height of an Input is now 40px. To have a height of 48px, you must specify `size="large"`. [#121](https://github.com/gsoft-inc/sg-orbit/issues/121)
+- Added a "secondary" variant to the "ghost" button [#142](https://github.com/gsoft-inc/sg-orbit/issues/142)
 
 ## @orbit-ui/react-search-input [breaking]
 
