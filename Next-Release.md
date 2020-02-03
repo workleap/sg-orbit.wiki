@@ -41,6 +41,7 @@
 ## @orbit-ui/react-label [patch]
 
 - Added support for `ref`
+- Added `icon` and `iconPosition` props. Those properties are the preferred way to specify an icon as the content of a label.
 
 ## @orbit-ui/react-input [new]
 
