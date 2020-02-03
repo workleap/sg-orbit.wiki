@@ -2,6 +2,7 @@
 
 - The `icon` prop now accept an element instead of a bool.
 - Added the `iconPosition` prop defaulted to "left".
+- The `label` prop now accept an element or shorthand props instead of a bool.
 
 ## @orbit-ui/tachyons [patch]
 
