@@ -14,7 +14,7 @@
 
 ## @orbit-ui/tachyons [patch]
 
-- Normalized the hover and focus selectors of products. Which means that `bg-hover-*` is now `hover-bg-*`, `fill-hover-*` is now `hover-fill-*`
+- Normalized the hover and focus selectors of products. Which means that `bg-hover-*` is now `hover-bg-*`, `fill-hover-*` is now `hover-fill-*` [#151](https://github.com/gsoft-inc/sg-orbit/issues/151)
 
 ## @orbit-ui/react-component-shared [minor]
 
