@@ -9,6 +9,7 @@
 - Basic button support for icons.
 - The default height of an Input is now 40px. To have a height of 48px, you must specify `size="large"`. [#121](https://github.com/gsoft-inc/sg-orbit/issues/121)
 - Added a "secondary" variant to the "ghost" button [#142](https://github.com/gsoft-inc/sg-orbit/issues/142)
+- Medium input, button and label font-size is now 16px instead of 18px [#147](https://github.com/gsoft-inc/sg-orbit/issues/147)
 
 ## @orbit-ui/react-search-input [breaking]
 
