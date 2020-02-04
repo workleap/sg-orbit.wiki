@@ -3,7 +3,7 @@
 - The `icon` prop now accept an element or shorthand props instead of a bool. Icon should not be defined in button content anymore. [#115](https://github.com/gsoft-inc/sg-orbit/issues/115)
 - Added the `iconPosition` prop defaulted to "left". [#115](https://github.com/gsoft-inc/sg-orbit/issues/115)
 - The `label` prop now accept an element or shorthand props instead of a bool. [#156](https://github.com/gsoft-inc/sg-orbit/issues/156)
-- The `tag` prop now accept an element or shorthand props instead of a bool.
+- The `tag` prop now accept an element or shorthand props instead of a bool. [#156](https://github.com/gsoft-inc/sg-orbit/issues/156)
 - The `color` prop is not supported anymore, use a `background-color` instead. [#98](https://github.com/gsoft-inc/sg-orbit/issues/98)
 
 ## @orbit-ui/react-label [breaking]
