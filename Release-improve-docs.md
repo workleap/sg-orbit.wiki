@@ -7,7 +7,7 @@
 
 ## @orbit-ui/react-label [breaking]
 
-- The `button` prop now accept an element or shorthand props instead of a bool. Button should not be defined in label content anymore.
+- The `button` prop now accept an element or shorthand props instead of a bool. Button should not be defined in label content anymore. [158](https://github.com/gsoft-inc/sg-orbit/issues/158)
 - Added a `tag` prop accepting an element or shorthand props
 - Added a `<Tag />` component. This component is basically an alias for `<Label circular empty />`.
 
