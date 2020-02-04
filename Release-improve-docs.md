@@ -1,9 +1,13 @@
 ## @orbit-ui/react-button [breaking]
 
-- The `icon` prop now accept an element instead of a bool.
+- The `icon` prop now accept an element or shorthand props instead of a bool. Icon should not be defined in button content anymore.
 - Added the `iconPosition` prop defaulted to "left".
 - The `label` prop now accept an element or shorthand props instead of a bool.
 - The `tag` prop now accept an element or shorthand props instead of a bool.
+
+## @orbit-ui/react-label [breaking]
+
+- The `button` prop now accept an element or shorthand props instead of a bool. Button should not be defined in label content anymore.
 
 ## @orbit-ui/tachyons [patch]
 
