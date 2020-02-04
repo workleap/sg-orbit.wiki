@@ -2,7 +2,7 @@
 
 - The `icon` prop now accept an element or shorthand props instead of a bool. Icon should not be defined in button content anymore.
 - Added the `iconPosition` prop defaulted to "left".
-- The `label` prop now accept an element or shorthand props instead of a bool.
+- The `label` prop now accept an element or shorthand props instead of a bool. [#156](https://github.com/gsoft-inc/sg-orbit/issues/156)
 - The `tag` prop now accept an element or shorthand props instead of a bool.
 
 ## @orbit-ui/react-label [breaking]
