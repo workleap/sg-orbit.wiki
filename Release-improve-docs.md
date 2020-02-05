@@ -23,3 +23,7 @@
 ## @orbit-ui/icons [minor]
 
 - Added a `createIconFromExisting` utility function (mostly used internally).
+
+## @orbit-ui/foundation [breaking]
+
+- Removed vendors colors `--outlook`, `--sharepoint`, `--teams`, `--planner`, `--one-drive`.
