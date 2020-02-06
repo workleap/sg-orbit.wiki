@@ -12,6 +12,7 @@
 - Medium input, button and label font-size is now 16px instead of 18px [#147](https://github.com/gsoft-inc/sg-orbit/issues/147)
 - Button icons are now 4px from the text instead of .35em.
 - Label icons are now 4px from the text instead of .35em.
+- Inverted buttons are not supported anymore until further notice.
 
 ## @orbit-ui/react-search-input [breaking]
 
