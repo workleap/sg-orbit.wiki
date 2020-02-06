@@ -26,5 +26,5 @@
 
 ## @orbit-ui/foundation [breaking]
 
-- Removed vendors colors `--outlook`(#2873BA), `--sharepoint`(#2873BA), `--teams`(#575AA7), `--planner`(#33763A), `--one-drive`(#0045F5).
+- Removed vendors colors `--outlook`(`#2873BA`), `--sharepoint`(`#2873BA`), `--teams`(`#575AA7`), `--planner`(`#33763A`), `--one-drive`(`#0045F5`).
 - Cloud-50 is now #F4F6F8.
