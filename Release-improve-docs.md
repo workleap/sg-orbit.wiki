@@ -26,4 +26,4 @@
 
 ## @orbit-ui/foundation [breaking]
 
-- Removed vendors colors `--outlook`, `--sharepoint`, `--teams`, `--planner`, `--one-drive`.
+- Removed vendors colors `--outlook`(#2873BA), `--sharepoint`(#2873BA), `--teams`(#575AA7), `--planner`(#33763A), `--one-drive`(#0045F5).
