@@ -13,6 +13,7 @@
 - Button icons are now 4px from the text instead of .35em.
 - Label icons are now 4px from the text instead of .35em.
 - Inverted buttons are not supported anymore until further notice.
+- Large button border radius is now half the button height.
 
 ## @orbit-ui/react-search-input [breaking]
 
