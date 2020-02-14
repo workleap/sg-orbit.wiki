@@ -5,5 +5,10 @@
 - Add more specificity to Tachyons selectors [#185](https://github.com/gsoft-inc/sg-orbit/issues/185)
 
 ## @orbit-ui/semantic-ui-theme [patch]
+
 - Basic buttons background are now white [#155](https://github.com/gsoft-inc/sg-orbit/issues/155)
 - Fix inputs loadings [#178](https://github.com/gsoft-inc/sg-orbit/issues/178)
+
+## @orbit-ui/foundation [patch]
+
+- Fix build scripts
