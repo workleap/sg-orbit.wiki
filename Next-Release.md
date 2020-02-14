@@ -12,3 +12,7 @@
 ## @orbit-ui/foundation [patch]
 
 - Fix build scripts
+
+## @orbit-ui/tachyons [patch]
+
+- Fix build scripts
