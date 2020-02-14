@@ -1,6 +1,8 @@
-### @orbit-ui/react-input [feature]
-- All <Textarea /> should now use this package instead of "semantic-ui-react".
-- All textareas should use the transparent prop instead of specifying className="transparent"
+## Fix last release issues
 
-### @orbit-ui/semantic-ui-theme [patch]
-- Basic buttons background are now white [issue 155](https://github.com/gsoft-inc/sg-orbit/issues/155)
+- Copy "foundation/atoms" folder to "dist/dist" [#187](https://github.com/gsoft-inc/sg-orbit/issues/187)
+- Support "mini" label [#186](https://github.com/gsoft-inc/sg-orbit/issues/186)
+- Add more specificity to Tachyons selectors [#185](https://github.com/gsoft-inc/sg-orbit/issues/185)
+
+## @orbit-ui/semantic-ui-theme [patch]
+- Basic buttons background are now white [#155](https://github.com/gsoft-inc/sg-orbit/issues/155)
