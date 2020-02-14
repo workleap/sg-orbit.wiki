@@ -20,3 +20,7 @@
 ## @orbit-ui/react-label [patch]
 
 - Support "mini" label [#186](https://github.com/gsoft-inc/sg-orbit/issues/186)
+
+## @orbit-ui/react-multi-select
+
+- Removed dimensions for default `searchIcon`
