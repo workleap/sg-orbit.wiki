@@ -15,4 +15,8 @@
 
 ## @orbit-ui/tachyons [patch]
 
-- Fix build scripts
+- Add more specificity to Tachyons selectors [#185](https://github.com/gsoft-inc/sg-orbit/issues/185)
+
+## @orbit-ui/react-label [patch]
+
+- Support "mini" label [#186](https://github.com/gsoft-inc/sg-orbit/issues/186)
