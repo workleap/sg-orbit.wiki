@@ -6,3 +6,4 @@
 
 ## @orbit-ui/semantic-ui-theme [patch]
 - Basic buttons background are now white [#155](https://github.com/gsoft-inc/sg-orbit/issues/155)
+- Fix inputs loadings [#178](https://github.com/gsoft-inc/sg-orbit/issues/178)
