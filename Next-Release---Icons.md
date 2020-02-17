@@ -11,3 +11,10 @@
 
 ## @orbit-ui/react-search-input [minor]
 - Updated to use the new icons size.
+
+## @orbit-ui/semantic-ui-theme [minor]
+- Updated the components to fit the new icons sizing chart for controls
+- Updated the mini label to have the same font-size as a tiny label.
+
+## @orbit-ui/react-label [minor]
+- Added an `highlight` prop
