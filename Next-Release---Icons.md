@@ -16,6 +16,7 @@
 - Updated the components to fit the new icons sizing chart for controls
 - Updated the mini label to have the same font-size as a tiny label.
 - A mini label is not bold anymore, to have a bold label add the `highlight` prop on the label component.
+- Remove "primary" class support for label. Use `naked` and `bg-primary-500` instead.
 
 ## @orbit-ui/react-label [minor]
 - Added an `highlight` prop
