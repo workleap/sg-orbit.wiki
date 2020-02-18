@@ -8,13 +8,22 @@
 - All official Orbit UI icons now support a `size` prop. You shouldn't specify dimension classes anymore.
 
 ## @orbit-ui/react-date-pickers [minor]
-- Updated to use the new icons size.
+- Updated to use the new icons size & packages.
 
 ## @orbit-ui/react-multi-select [minor]
-- Updated to use the new icons size.
+- Updated to use the new icons size & packages.
 
 ## @orbit-ui/react-search-input [minor]
-- Updated to use the new icons size.
+- Updated to use the new icons size & packages.
+
+## @orbit-ui/react-button [minor]
+- Updated to use the new icons size & packages.
+
+## @orbit-ui/react-label [minor]
+- Updated to use the new icons size & packages.
+
+## @orbit-ui/react-input [minor]
+- Updated to use the new icons size & packages.
 
 ## @orbit-ui/semantic-ui-theme [breaking]
 - Updated the components to fit the new icons sizing chart for controls
@@ -24,3 +33,6 @@
 
 ## @orbit-ui/react-label [minor]
 - Added an `highlight` prop
+
+## @orbit-ui/react-components-shared [minor]
+- Added sizes constants
