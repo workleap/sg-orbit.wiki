@@ -1,7 +1,11 @@
 ## @orbit-ui/icons [breaking]
 - Deleted a few deprecated icons: `icon-arrow-outline.svg`, `icon-checkmark.svg`, `icon-chevron.svg`, `icon-magnifier.svg` and `arrow-full-icon.svg`
-- Added `Icon` and  `MultiVariantIcon` components.
-- Orbit icons now support a `size` prop. You shouldn't specify dimension classes anymore.
+- Moved all icons React components to @orbit-ui/react-icons packages
+
+## @orbit-ui/react-icons [new]
+- Contains all React component for official Orbit UI icons
+- Added `Icon` and  `MultiVariantIcon` components to standardize icons sizes. 
+- All official Orbit UI icons now support a `size` prop. You shouldn't specify dimension classes anymore.
 
 ## @orbit-ui/react-date-pickers [minor]
 - Updated to use the new icons size.
