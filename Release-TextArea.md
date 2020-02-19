@@ -18,3 +18,6 @@
 
 ## @orbit-ui/react-search-input
 - Remove `type="button"` from `<Button />` components. [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
+
+## @orbit-ui/react-component-shared
+- Added a `useForwardRef` hook
