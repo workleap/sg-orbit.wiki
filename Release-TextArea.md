@@ -4,7 +4,7 @@
 ## @orbit-ui/semantic-ui-theme [minor]
 - Updated theme to support textarea.
 
-## @orbit-ui/react-button
+## @orbit-ui/react-button [minor]
 - Added a default `type` of `button` [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
 
 ## @orbit-ui/react-date-picker [minor]
