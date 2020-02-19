@@ -5,16 +5,16 @@
 - Added a default `type` of `button` [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
 
 ## @orbit-ui/react-date-picker
-- Remove `type="button"` from `<Button />` components.
+- Remove `type="button"` from `<Button />` components. [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
 
 ## @orbit-ui/react-input
-- Remove `type="button"` from `<Button />` components.
+- Remove `type="button"` from `<Button />` components. [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
 
 ## @orbit-ui/react-label
-- Remove `type="button"` from `<Button />` components.
+- Remove `type="button"` from `<Button />` components. [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
 
 ## @orbit-ui/react-multi-select
-- Remove `type="button"` from `<Button />` components.
+- Remove `type="button"` from `<Button />` components. [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
 
 ## @orbit-ui/react-search-input
-- Remove `type="button"` from `<Button />` components.
+- Remove `type="button"` from `<Button />` components. [#198](https://github.com/gsoft-inc/sg-orbit/issues/198)
