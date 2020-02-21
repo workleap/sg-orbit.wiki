@@ -9,3 +9,7 @@
 
 ## @orbit-ui/react-dropdown [new]
 - All dropdown should use this component instead of semantic-ui-react dropdown component.
+
+## @orbit-ui/react-icons [breaking]
+- `<Icon />` and `<MultiVariantIcon />` now accept a component type instead of a React element.
+- Added HOC factories `Icon.create` and `MultiVariantIcon .create`
