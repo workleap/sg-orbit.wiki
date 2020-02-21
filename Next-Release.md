@@ -6,3 +6,6 @@
 
 ## @orbit-ui/react-input [minor]
 - Added a `resizable` prop to the TextArea component.
+
+## @orbit-ui/react-dropdown [new]
+- All dropdown should use this component now.
