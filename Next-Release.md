@@ -8,4 +8,4 @@
 - Added a `resizable` prop to the TextArea component.
 
 ## @orbit-ui/react-dropdown [new]
-- All dropdown should use this component now.
+- All dropdown should use this component instead of semantic-ui-react dropdown component.
