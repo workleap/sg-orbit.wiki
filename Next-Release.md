@@ -12,7 +12,7 @@
 
 ## @orbit-ui/react-icons [breaking]
 - `<Icon />` and `<MultiVariantIcon />` now accept a component type instead of a React element.
-- Added HOC factories `Icon.create` and `MultiVariantIcon .create`
+- Added HOC factories `Icon.create` and `MultiVariantIcon.create`
 
 ## @orbit-ui/tachyons [patch]
 - Fix Apricot fill styles [#208](https://github.com/gsoft-inc/sg-orbit/issues/208)
