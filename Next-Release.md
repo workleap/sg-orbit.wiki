@@ -16,3 +16,6 @@
 
 ## @orbit-ui/tachyons [patch]
 - Fix Apricot fill styles [#208](https://github.com/gsoft-inc/sg-orbit/issues/208)
+
+## @orbit-ui/react-components [patch]
+- Added missing exports
