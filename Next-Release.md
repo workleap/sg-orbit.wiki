@@ -14,6 +14,7 @@
 - A dropdown item doesn't support the `image` prop anymore use `avatar` instead (not flag as breaking since it was not used). [#199](https://github.com/gsoft-inc/sg-orbit/issues/199)
 - A dropdown item doesn't support the `icon` prop anymore, use `icons` instead (not flag as breaking since it was not used).
 - A dropdown item doesn't support `content` prop anymore (not flag as breaking since it was not used).
+- Dropdown now open on enter keypress [#237](https://github.com/gsoft-inc/sg-orbit/issues/237).
 
 ## @orbit-ui/react [patch]
 - Added `form.css` to css bundle [#235](https://github.com/gsoft-inc/sg-orbit/issues/235)
