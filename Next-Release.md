@@ -11,8 +11,9 @@
 - Added support for description in a dropdown item (https://react.semantic-ui.com/modules/dropdown/).
 - Dropdown actions are now a possibility.
 - Error state was broken, a border has been added to the whole dropdown.
-- A dropdown item doesn't support the `image` prop anymore (not flag as breaking since it was not used).
-- A dropdown item now support an `avatar` prop.
+- A dropdown item doesn't support the `image` prop anymore use `avatar` instead (not flag as breaking since it was not used).
+- A dropdown item doesn't support the `icon` prop anymore, use `icons` instead (not flag as breaking since it was not used).
+- A dropdown item doesn't support `content` prop anymore (not flag as breaking since it was not used).
 
 ## @orbit-ui/react [patch]
 - Added `form.css` to css bundle [#235](https://github.com/gsoft-inc/sg-orbit/issues/235)
