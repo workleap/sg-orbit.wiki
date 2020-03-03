@@ -1,6 +1,6 @@
 ## @orbit-ui/semantic-ui-theme [patch]
 - Fix selection dropdown input left padding to be aligned with the items content.
-- Reset dropdown item image margin-right to 0.5rem.
+- Reset dropdown item image margin-right to `0.5rem`.
 
 ## @orbit-ui/react-dropdown [minor]
 - Added a focus state to inline dropdown.
