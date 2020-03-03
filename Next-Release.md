@@ -11,3 +11,5 @@
 - Added support for description in a dropdown item (https://react.semantic-ui.com/modules/dropdown/).
 - Dropdown actions are now a possibility.
 - Error state was broken, a border has been added to the whole dropdown.
+- A dropdown item doesn't support the `image` prop anymore (not flag as breaking since it was not used).
+- A dropdown item now support an `avatar` prop.
