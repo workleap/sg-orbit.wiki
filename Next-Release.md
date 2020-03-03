@@ -7,3 +7,4 @@
 - Clearable dropdowns X icon was too big, this is now a thing of the past.
 - Added support for description in a dropdown item (https://react.semantic-ui.com/modules/dropdown/).
 - Dropdown actions are now a possibility.
+- Error state was broken, a border has been added to the whole dropdown.
