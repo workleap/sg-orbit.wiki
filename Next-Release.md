@@ -19,10 +19,10 @@
 ## @orbit-ui/react [patch]
 - Added `form.css` to css bundle [#235](https://github.com/gsoft-inc/sg-orbit/issues/235)
 
-## @orbit-ui/react-date-picker
+## @orbit-ui/react-date-picker [minor]
 - Non fluid date pickers container are now `inline-block` instead of `inline-flex`.
 - Fluid date pickers container now have a `width` of 100%.
 
-## @orbit-ui/react-search-input
+## @orbit-ui/react-search-input [minor]
 - Non fluid search-inputs container are now `inline-block` instead of `inline-flex`.
 - Fluid search-inputs container now have a `width` of 100%.
