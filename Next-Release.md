@@ -29,3 +29,6 @@
 ## @orbit-ui/react-search-input [minor]
 - Non fluid search-inputs container are now `inline-block` instead of `inline-flex`.
 - Fluid search-inputs container now have a `width` of 100%.
+
+## @orbit-ui/react-popup [minor]
+- Added `<Tooltip />` HOC. Use this component instead of `<Popup />` from "semantic-ui-react".
