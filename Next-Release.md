@@ -27,7 +27,7 @@
 ## @orbit-ui/react-date-picker [minor]
 - Non fluid date pickers container are now `inline-block` instead of `inline-flex`.
 - Fluid date pickers container now have a `width` of 100%.
-- `<DateRangePicker` and `SingleDatePicker` now render a readonly "@orbit-ui/react-input" component instead of rendering is own custom readonly input.
+- `<DateRangePicker` and `SingleDatePicker` now render a readonly "@orbit-ui/react-input" component instead of rendering is own custom readonly input. [#175](https://github.com/gsoft-inc/sg-orbit/issues/175)
 
 ## @orbit-ui/react-search-input [minor]
 - Non fluid search-inputs container are now `inline-block` instead of `inline-flex`.
