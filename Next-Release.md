@@ -5,6 +5,7 @@
 ## @orbit-ui/react-dropdown [minor]
 - Added support for description in a dropdown item (https://react.semantic-ui.com/modules/dropdown/).
 - Dropdown now open on enter keypress [#237](https://github.com/gsoft-inc/sg-orbit/issues/237).
+- Added support for basic Dropdown menu.
 
 ## @orbit-ui/react-select [new]
 - Use `<Select />` instead of `<Dropdown selection />` and `<Dropdown inline />`.
@@ -18,6 +19,7 @@
 - Added support for loading (standard select only).
 - Icon in a select item are now vertically aligned.
 - Clearable select X icon was too big, this is now a thing of the past.
+- Added support for multiple values select
 
 ## @orbit-ui/react [patch]
 - Added `form.css` to css bundle [#235](https://github.com/gsoft-inc/sg-orbit/issues/235)
@@ -25,6 +27,7 @@
 ## @orbit-ui/react-date-picker [minor]
 - Non fluid date pickers container are now `inline-block` instead of `inline-flex`.
 - Fluid date pickers container now have a `width` of 100%.
+- `<DateRangePicker` and `SingleDatePicker` now render a readonly "@orbit-ui/react-input" component instead of rendering is own custom readonly input.
 
 ## @orbit-ui/react-search-input [minor]
 - Non fluid search-inputs container are now `inline-block` instead of `inline-flex`.
@@ -32,3 +35,6 @@
 
 ## @orbit-ui/react-popup [minor]
 - Added `<Tooltip />` HOC. Use this component instead of `<Popup />` from "semantic-ui-react".
+
+## @orbit-ui/react-input [minor]
+- Added a `button` prop.
