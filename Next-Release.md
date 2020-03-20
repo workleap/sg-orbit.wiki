@@ -5,7 +5,7 @@
 ## @orbit-ui/react-dropdown [minor]
 - Added support for description in a dropdown item (https://react.semantic-ui.com/modules/dropdown/).
 - Dropdown now open on enter keypress [#237](https://github.com/gsoft-inc/sg-orbit/issues/237).
-- Added support for basic Dropdown menu.
+- Added support for basic Dropdown menu. [#241](https://github.com/gsoft-inc/sg-orbit/issues/241)
 
 ## @orbit-ui/react-select [new]
 - Use `<Select />` instead of `<Dropdown selection />` and `<Dropdown inline />`.
