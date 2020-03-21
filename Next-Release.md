@@ -37,7 +37,7 @@
 - Added `<Tooltip />` HOC. Use this component instead of `<Popup />` from "semantic-ui-react".
 
 ## @orbit-ui/react-input [minor]
-- Added a `button` prop.
+- Added a `button` prop. [#175](https://github.com/gsoft-inc/sg-orbit/issues/175)
 
 ## @orbit-ui/react-button [patch]
 - Button in loading now hide label or tag [#262](https://github.com/gsoft-inc/sg-orbit/issues/262)
