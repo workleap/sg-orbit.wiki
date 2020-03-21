@@ -38,3 +38,6 @@
 
 ## @orbit-ui/react-input [minor]
 - Added a `button` prop.
+
+## @orbit-ui/react-button [patch]
+- Button in loading now hide label or tag [#262](https://github.com/gsoft-inc/sg-orbit/issues/262)
