@@ -45,5 +45,8 @@
 ## @orbit-ui/react-button [patch]
 - Button in loading now hide label or tag [#262](https://github.com/gsoft-inc/sg-orbit/issues/262)
 
-## @orbit-ui/multi-select [minor]
+## @orbit-ui/react-multi-select [minor]
+- Added support for `style` prop.
+
+## @orbit-ui/react-popup [minor]
 - Added support for `style` prop.
