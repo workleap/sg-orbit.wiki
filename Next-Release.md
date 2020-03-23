@@ -33,6 +33,7 @@
 - Non fluid search-inputs container are now `inline-block` instead of `inline-flex`.
 - Fluid search-inputs container now have a `width` of 100%.
 - Input clear button is using the new `button` prop instead of rendering a custom clear button.
+- Added support for `style` prop.
 
 ## @orbit-ui/react-popup [minor]
 - Added `<Tooltip />` HOC. Use this component instead of `<Popup />` from "semantic-ui-react".
