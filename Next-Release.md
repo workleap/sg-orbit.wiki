@@ -39,8 +39,11 @@
 ## @orbit-ui/react-popup [minor]
 - Added `<Tooltip />` HOC. Use this component instead of `<Popup />` from "semantic-ui-react".
 
-## @orbit-ui/react-input [minor]
-- Added a `button` prop. [#175](https://github.com/gsoft-inc/sg-orbit/issues/175)
+## @orbit-ui/react-input [breaking]
+- Added a `button` prop to the input component. [#175](https://github.com/gsoft-inc/sg-orbit/issues/175)
+- Added the `<Checkbox />`, `<Toggle />` and `<Radio />` components. Use these components instead of SUI `<Checkbox />` component. [#267](https://github.com/gsoft-inc/sg-orbit/issues/267) [#270](https://github.com/gsoft-inc/sg-orbit/issues/270) [#251](https://github.com/gsoft-inc/sg-orbit/issues/251) [#252](https://github.com/gsoft-inc/sg-orbit/issues/252) [#250](https://github.com/gsoft-inc/sg-orbit/issues/250) [#273](https://github.com/gsoft-inc/sg-orbit/issues/273) [#249](https://github.com/gsoft-inc/sg-orbit/issues/249)
+- To set the text associated to a checkbox, toggle or radio, use the property `text` instead of `label`,
+- The `text` property now only support string content. For rich content, use the managed properties `icon` and `label` instead.
 
 ## @orbit-ui/react-button [patch]
 - Button in loading now hide label or tag [#262](https://github.com/gsoft-inc/sg-orbit/issues/262)
