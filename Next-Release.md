@@ -2,7 +2,8 @@
 - Fix selection dropdown input left padding to be aligned with the items content.
 - Reset dropdown item image margin-right to `0.5rem`.
 
-## @orbit-ui/react-dropdown [minor]
+## @orbit-ui/react-dropdown [breaking]
+- Extracted the selection variants to the new react-select component.
 - Added support for description in a dropdown item (https://react.semantic-ui.com/modules/dropdown/).
 - Dropdown now open on enter keypress [#237](https://github.com/gsoft-inc/sg-orbit/issues/237).
 - Added support for basic Dropdown menu. [#241](https://github.com/gsoft-inc/sg-orbit/issues/241)
