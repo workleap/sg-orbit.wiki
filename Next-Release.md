@@ -1,4 +1,4 @@
-This release is special since all the standalone React components packages are not available anymore. The React components are now distributed through a single packages `@orbit-ui/react-components`.
+This release is special since all the standalone React components packages are not available anymore. The React components are now only distributed through a single packages `@orbit-ui/react-components`.
 
 ## @orbit-ui/react [breaking]
 - Added `form.css` to css bundle [#235](https://github.com/gsoft-inc/sg-orbit/issues/235)
