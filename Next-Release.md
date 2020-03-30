@@ -1,5 +1,5 @@
 ## Dependencies	
-- We moved from [styled-jsx](https://github.com/zeit/styled-jsx) to basic CSS stylesheet for custom styling. The dependency to styled-jsx have been removed.
+- We moved from [styled-jsx](https://github.com/zeit/styled-jsx) to basic CSS stylesheet for custom styling. The dependency to styled-jsx have been removed. [#146](https://github.com/gsoft-inc/sg-orbit/issues/146)
 - Removed `classnames` dependency.
 
 ## @orbit-ui/semantic-ui-theme [minor]
