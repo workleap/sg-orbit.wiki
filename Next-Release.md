@@ -1,3 +1,7 @@
+## Dependencies	
+- We moved from [styled-jsx](https://github.com/zeit/styled-jsx) to basic CSS stylesheet for custom styling. The dependency to styled-jsx have been removed.
+- Removed `classnames` dependency.
+
 ## @orbit-ui/semantic-ui-theme [minor]
 ### Button
 - A button now render as `inline-flex` instead of `flex`.
