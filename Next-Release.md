@@ -21,7 +21,7 @@
 - Fixed a bug where Multiple values select expand to infinite instead of wrapping [#286](https://github.com/gsoft-inc/sg-orbit/issues/265)
 
 ## @orbit-ui/react-components [minor]
-### Button
+### Button [minor]
 - Added support for `link` button. [#239](https://github.com/gsoft-inc/sg-orbit/issues/239)
 
 ## @orbit-ui/tachyons [breaking]
