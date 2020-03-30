@@ -19,7 +19,7 @@
 - Fixed an alignment issue with Indeterminate checkbox when not default size. [#285](https://github.com/gsoft-inc/sg-orbit/issues/285)
 - Fixed an alignment issue with radio button. [#286](https://github.com/gsoft-inc/sg-orbit/issues/286)
 
-## @orbit-ui/react-components
+## @orbit-ui/react-components [minor]
 ### Button
 - Added support for `link` button. [#239](https://github.com/gsoft-inc/sg-orbit/issues/239)
 
