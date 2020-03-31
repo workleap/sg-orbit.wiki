@@ -27,3 +27,4 @@
 ## @orbit-ui/tachyons [breaking]
 - Removed `links.css` module since it's conflicting with Semantic UI theme. [#239](https://github.com/gsoft-inc/sg-orbit/issues/239)
 - Added `auto` selectors for paddings and margins [#146](https://github.com/gsoft-inc/sg-orbit/issues/146)
+- Added shadows on `hover` and `focus` [#295](https://github.com/gsoft-inc/sg-orbit/issues/295)
