@@ -5,3 +5,21 @@
 ### Select
 - Select was not closing when selecting an item with the enter key. This is fixed.
 - When selecting an item having an avatar or icons, the item avatar or icons will be displayed in the selected value instead of displaying only the item text. [#277](https://github.com/gsoft-inc/sg-orbit/issues/277)
+
+## @orbit-ui/semantic-ui-theme [minor]
+
+### Button
+- When a tag is inside a disabled button it is now loosing some of it's opacity (40%). [#289](https://github.com/gsoft-inc/sg-orbit/issues/289)
+- Horizontal padding is now following input and dropdown's logic. [#293](https://github.com/gsoft-inc/sg-orbit/issues/293) *While non breaking this could shorter some buttons and requiring to remove the compact property to follow your design*
+
+### Label
+- Button in Labels are now following a logical scale. [#256](https://github.com/gsoft-inc/sg-orbit/issues/256)
+- Horizontal padding is now following input and dropdown's logic. [#293](https://github.com/gsoft-inc/sg-orbit/issues/293)
+- Some labels were not using an approved font-size, _looking at you big label_, this is now fixed. [#191](https://github.com/gsoft-inc/sg-orbit/issues/191)
+
+### Select
+- In certain situations when a dropdown was open near a select containing an icon that icon was showing over the opened select, this is now fixed. (https://github.com/gsoft-inc/sg-orbit/issues/284)[#284]
+- When opened, the dropdown now keeps a border. (https://github.com/gsoft-inc/sg-orbit/issues/207)[#207]
+
+### Date Picker
+- When opened, the calendar now has a border. (https://github.com/gsoft-inc/sg-orbit/issues/207)[#207]
