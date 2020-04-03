@@ -7,7 +7,7 @@
 - When selecting an item having an avatar or icons, the item avatar or icons will be displayed in the selected value instead of displaying only the item text. [#277](https://github.com/gsoft-inc/sg-orbit/issues/277)
 
 ### Date Picker
-- When opened, the calendar now has a border. (https://github.com/gsoft-inc/sg-orbit/issues/207)[#207]
+- When opened, the calendar now has a border. [#207](https://github.com/gsoft-inc/sg-orbit/issues/207)
 
 ## @orbit-ui/semantic-ui-theme [minor]
 
@@ -21,5 +21,5 @@
 - Some labels were not using an approved font-size, _looking at you big label_, this is now fixed. [#191](https://github.com/gsoft-inc/sg-orbit/issues/191)
 
 ### Select
-- In certain situations when a dropdown was open near a select containing an icon that icon was showing over the opened select, this is now fixed. (https://github.com/gsoft-inc/sg-orbit/issues/284)[#284]
-- When opened, the dropdown now keeps a border. (https://github.com/gsoft-inc/sg-orbit/issues/207)[#207]
+- In certain situations when a dropdown was open near a select containing an icon that icon was showing over the opened select, this is now fixed. [#284](https://github.com/gsoft-inc/sg-orbit/issues/284)
+- When opened, the dropdown now keeps a border. [#207](https://github.com/gsoft-inc/sg-orbit/issues/207)
