@@ -1,6 +1,9 @@
 ## Dependencies	
 - Removed `react-spring` dependency.
 
+## Styling
+- All Orbit UI custom CSS classes not starts with the prefix `.o-ui`
+
 ## @orbit-ui/react-components [minor]
 ### Select [minor]
 - Select was not closing when selecting an item with the enter key. This is fixed.
