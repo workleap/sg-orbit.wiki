@@ -23,3 +23,6 @@
 ### Select [minor]
 - In certain situations when a dropdown was open near a select containing an icon that icon was showing over the opened select, this is now fixed. [#284](https://github.com/gsoft-inc/sg-orbit/issues/284)
 - When opened, the dropdown now keeps a border. [#207](https://github.com/gsoft-inc/sg-orbit/issues/207)
+
+### Input [minor]
+- Removed Microsoft Edge X since we support clearable inputs anyway. [302](https://github.com/gsoft-inc/sg-orbit/issues/302)
