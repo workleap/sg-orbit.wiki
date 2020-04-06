@@ -12,6 +12,12 @@
 ### Date Picker [minor]
 - When opened, the calendar now has a border. [#207](https://github.com/gsoft-inc/sg-orbit/issues/207)
 
+### Count [new]
+- New component to associate a quantity with a text or a component. [#280](https://github.com/gsoft-inc/sg-orbit/issues/280)
+
+### Checkbox [minor]
+- Added the prop `count` to provide a `<Count />` component. [#280](https://github.com/gsoft-inc/sg-orbit/issues/280)
+
 ## @orbit-ui/semantic-ui-theme [minor]
 
 ### Button [minor]
@@ -29,9 +35,3 @@
 
 ### Input [minor]
 - Removed Microsoft Edge "x" button suppport since we support clearable inputs anyway. [302](https://github.com/gsoft-inc/sg-orbit/issues/302)
-
-### Count [new]
-- New component to associate a quantity with a text or a component. [#280](https://github.com/gsoft-inc/sg-orbit/issues/280)
-
-### Checkbox [minor]
-- Added the prop `count` to provide a `<Count />` component. [#280](https://github.com/gsoft-inc/sg-orbit/issues/280)
