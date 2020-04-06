@@ -25,4 +25,10 @@
 - When opened, the dropdown now keeps a border. [#207](https://github.com/gsoft-inc/sg-orbit/issues/207)
 
 ### Input [minor]
-- Removed Microsoft Edge X since we support clearable inputs anyway. [302](https://github.com/gsoft-inc/sg-orbit/issues/302)
+- Removed Microsoft Edge "x" button suppport since we support clearable inputs anyway. [302](https://github.com/gsoft-inc/sg-orbit/issues/302)
+
+### Count [new]
+- New component to associate a quantity with a text or a component. [#280](https://github.com/gsoft-inc/sg-orbit/issues/280)
+
+### Checkbox [minor]
+- Added the prop `count` to provide a `<Count />` component. [#280](https://github.com/gsoft-inc/sg-orbit/issues/280)
