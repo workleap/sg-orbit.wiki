@@ -7,3 +7,6 @@
 
 ### NumberInput [new]
 - New input component for numbers.
+
+### MultiSelect [patch]
+- Fixed Multi-Select items padding between the remove button and the right corner of the label
