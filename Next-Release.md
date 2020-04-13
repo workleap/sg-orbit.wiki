@@ -13,3 +13,15 @@
 
 ### DropdownMenu [new]
 - New menu component. Use this component instead of `Dropdown />`.
+
+## @orbit-ui/semantic-ui-theme
+
+### Date Picker [minor]
+- Fixed a bug where large date picker text was too long in some date choice. [308](https://github.com/gsoft-inc/sg-orbit/issues/308)
+
+### Checkbox [minor]
+- Fixed a bug where the spacing between a medium checkbox was bigger than on a large. They all have a 8px margin now. [308](https://github.com/gsoft-inc/sg-orbit/issues/304).
+
+### Label [minor]
+- Fixed a bug where a label containing an avatar or icon was not following our padding scale # [306](https://github.com/gsoft-inc/sg-orbit/issues/306).
+- Fixed a bug where a label text was wrapping when too long. [307](https://github.com/gsoft-inc/sg-orbit/issues/307)
