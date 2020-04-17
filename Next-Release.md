@@ -25,3 +25,6 @@
 ### Label [minor]
 - Fixed a bug where a label containing an avatar or icon was not following our padding scale [#306](https://github.com/gsoft-inc/sg-orbit/issues/306).
 - Fixed a bug where a label text was wrapping when too long. [#307](https://github.com/gsoft-inc/sg-orbit/issues/307)
+
+### Select [minor]
+- Fixed a bug where loading state was not rendering correctly in inline selects. [#325](https://github.com/gsoft-inc/sg-orbit/issues/325).
