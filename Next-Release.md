@@ -14,7 +14,7 @@
 ### DropdownMenu [new]
 - New menu component. Use this component instead of `Dropdown />`.
 
-## @orbit-ui/semantic-ui-theme
+## @orbit-ui/semantic-ui-theme [minor]
 
 ### Date Picker [minor]
 - Fixed a bug where large date picker text was too long in some date choice. [#308](https://github.com/gsoft-inc/sg-orbit/issues/308)
