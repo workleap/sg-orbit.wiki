@@ -28,3 +28,7 @@
 
 ### Select [minor]
 - Fixed a bug where loading state was not rendering correctly in inline selects. [#325](https://github.com/gsoft-inc/sg-orbit/issues/325).
+- Added a transparent property which removes a Select border and left padding, this is similar to a transparent input. [#323](https://github.com/gsoft-inc/sg-orbit/issues/323)
+
+### Button [minor]
+- Fixed a bug where a button rendered as a link was not showing correctly in Safari. [#327](https://github.com/gsoft-inc/sg-orbit/issues/327)
