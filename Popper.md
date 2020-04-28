@@ -9,3 +9,4 @@
 ### Date Pickers [breaking]
 - Now using the `<Popper />` component instead of `<Popup />` [#110](https://github.com/gsoft-inc/sg-orbit/issues/110)
 - Position have changed to match [PopperJs](https://popper.js.org/) positions. Use any of "auto", "auto-start", "auto-end", "top", "top-start", "top-end", "bottom", "bottom-start", "bottom-end", "right", "right-start", "right-end", "left", "left-start", "left-end" instead. [#110](https://github.com/gsoft-inc/sg-orbit/issues/110)
+- zIndex prop is now a number instead of a string
