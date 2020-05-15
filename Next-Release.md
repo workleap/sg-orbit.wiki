@@ -15,7 +15,17 @@
 ### SearchInput [breaking]
 - Renamed `useDefaultResultsFetcher` to `withDefaultResultsFetcher` to avoid confusion with React hooks naming convention.
 - Handlers no longer provide the `props` as the last argument.
+- Added an `input` prop for TextInput shorthand.
 
 ### MultiSelect [breaking]
 - Renamed for `TagPicker`
 - Handlers no longer provide the `props` as the last argument.
+- `searchInput` prop is now a TextInput shorthand.
+
+### TextInput & NumberInput [breaking]
+- `className` now render on the actual input instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
+- Added `wrapperStyle` prop.
+
+### Select & DropdownMenu [breaking]
+- `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
+- Added `wrapperStyle` prop.
