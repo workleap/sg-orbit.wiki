@@ -29,3 +29,23 @@
 ### Select & DropdownMenu [breaking]
 - `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
 - Added `wrapperStyle` prop.
+
+## @orbit-ui/semantic-ui-theme [tbd]
+
+### Icons [tbd]
+- Added a new icon size in order to accommodate cases where icons were the same size of a button.
+
+### Checkbox [minor]
+- Added focus and active states to all of the checkbox [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
+
+### Label [minor]
+- Added focus and active states to all of the buttons inside a label. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
+
+### Select [minor]
+- Added focus and active states to all of the selects. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
+- Added a differentiation between an hovered item and selected via keyboard style.
+- Transparent Select is now following it's own sizing scale, making it similar to a dropdown menu.
+
+### Button [minor]
+- Added focus and active states to all of the buttons. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
+- Added a new button size in order to accommodate cases where buttons were the same size of their parent. This is for internal use only.
