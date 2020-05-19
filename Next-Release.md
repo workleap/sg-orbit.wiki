@@ -32,14 +32,14 @@
 
 ## @orbit-ui/semantic-ui-theme [tbd]
 
-### Icons [tbd]
-- Added a new icon size in order to accommodate cases where icons were the same size of a button.
+### Icons [minor]
+- Updated both the close 24 and 32 icon in order to have them take more space. This might impact the look of some of your features. Keep an eye open.
+
+### Label [minor]
+- When no text is present in a label the icon size is using a more sensitive sizing chart. tl;dr the icon is bigger.
 
 ### Checkbox [minor]
 - Added focus and active states to all of the checkbox [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
-
-### Label [minor]
-- Added focus and active states to all of the buttons inside a label. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
 
 ### Select [minor]
 - Added focus and active states to all of the selects. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
@@ -49,3 +49,7 @@
 ### Button [minor]
 - Added focus and active states to all of the buttons. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
 - Added a new button size in order to accommodate cases where buttons were the same size of their parent. This is for internal use only.
+- When no text is present in a button the icon size is using a more sensitive sizing chart. tl;dr the icon is bigger.
+
+## Foundations [Breaking]
+- Pseudo hover class was not following the philosophy of Atomic CSS. We fixed it by splitting the pseudo hover and focus class. Giving more granular control to the user. e.g. `hover-white` is now only modifying the hover state of an element, if you need, and should, a focus state please use `focus-white`. Focus and hover should be different as they are a different state. Please refer to the guidelines provided when in doubt.
