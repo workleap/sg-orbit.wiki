@@ -26,7 +26,12 @@
 - `className` now render on the actual input instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
 - Added `wrapperStyle` prop.
 
-### Select & DropdownMenu [breaking]
+### DropdownMenu [breaking]
+- `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
+- Added `wrapperStyle` prop.
+- `DropdownMenu.Item` shouldn't be used, use `DropdownMenu.LinkItem` or `DropdownMenu.ButtonItem` instead.
+
+### Select [breaking]
 - `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
 - Added `wrapperStyle` prop.
 
