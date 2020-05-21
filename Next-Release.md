@@ -35,6 +35,12 @@
 - `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
 - Added `wrapperStyle` prop.
 
+### Button [minor]
+- Now support text from the `content` prop [#349](https://github.com/gsoft-inc/sg-orbit/issues/349)
+
+### Label [minor]
+- Now support text from the `content` prop [#349](https://github.com/gsoft-inc/sg-orbit/issues/349)
+
 ## @orbit-ui/semantic-ui-theme [tbd]
 
 ### Icons [minor]
