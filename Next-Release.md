@@ -18,7 +18,7 @@
 - Added an `input` prop for TextInput shorthand.
 
 ### MultiSelect [breaking]
-- Renamed for `TagPicker`
+- Renamed for `TagsPicker`
 - Handlers no longer provide the `props` as the last argument.
 - `searchInput` prop is now a TextInput shorthand.
 
@@ -34,6 +34,7 @@
 ### Select [breaking]
 - `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
 - Added `wrapperStyle` prop.
+- Support for actions have been removed. As far as we know it wasn't used by any apps and the designers will not add them future designs.
 
 ### Button [minor]
 - Now support text from the `content` prop [#349](https://github.com/gsoft-inc/sg-orbit/issues/349)
