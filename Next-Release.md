@@ -36,12 +36,6 @@
 - Added `wrapperStyle` prop.
 - Support for actions have been removed. As far as we know it wasn't used by any apps and the designers will not add them future designs.
 
-### Button [minor]
-- Now support text from the `content` prop [#349](https://github.com/gsoft-inc/sg-orbit/issues/349)
-
-### Label [minor]
-- Now support text from the `content` prop [#349](https://github.com/gsoft-inc/sg-orbit/issues/349)
-
 ## @orbit-ui/semantic-ui-theme [tbd]
 
 ### Icons [minor]
