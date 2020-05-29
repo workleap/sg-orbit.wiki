@@ -8,7 +8,7 @@
 
 ### DatePickers [breaking]
 - Now using the `<Popper />` component instead of `<Popup />` [#110](https://github.com/gsoft-inc/sg-orbit/issues/110)
-- `position` and `offset` have been replaced by `upward`
+- `position` and `offset` have been replaced by `upward` and `direction`
 - `zIndex` prop is now a number instead of a string [#110](https://github.com/gsoft-inc/sg-orbit/issues/110)
 - Handlers no longer provide the `props` as the last argument.
 
