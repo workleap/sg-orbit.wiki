@@ -25,6 +25,7 @@
 ### TextInput & NumberInput [breaking]
 - `className` now render on the actual input instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
 - Added `wrapperStyle` prop.
+- Fixed an issue where an input in error would apply a transparent background instead of a white one.
 
 ### DropdownMenu [breaking]
 - `className` now render on the actual select instead of the wrapper. To render a class on the wrapper, you should now use the new `wrapperClassName` prop.
