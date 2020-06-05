@@ -53,10 +53,11 @@
 - Added a differentiation between an hovered item and selected via keyboard style.
 - Transparent Select is now following it's own sizing scale, making it similar to a dropdown menu.
 
-### Button [minor]
+### Button [Breaking]
 - Added focus and active states to all of the buttons. [189](https://github.com/gsoft-inc/sg-orbit/issues/189)
 - Added a new button size in order to accommodate cases where buttons were the same size of their parent. This is for internal use only.
 - When no text is present in a button the icon size is using a more sensitive sizing chart. tl;dr the icon is bigger.
+- There was inconsistencies between a Button and a Link Button, Link Button now follows the Button color logic. Default is marine, Primary is colored(from default), secondary is lighter. Basic is no more, use default instead.
 
 ## Foundations [Breaking]
 - Pseudo hover class was not following the philosophy of Atomic CSS. We fixed it by splitting the pseudo hover and focus class. Giving more granular control to the user. e.g. `hover-white` is now only modifying the hover state of an element, if you need, and should, a focus state please use `focus-white`. Focus and hover should be different as they are a different state. Please refer to the guidelines provided when in doubt.
