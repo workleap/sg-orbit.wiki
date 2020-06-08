@@ -39,6 +39,9 @@
 
 ## @orbit-ui/semantic-ui-theme [breaking]
 
+### Foundations [minor]
+- Cloud 50 was too light, it's now #F0F1F3. [377](https://github.com/gsoft-inc/sg-orbit/issues/377)
+
 ### Icons [minor]
 - Updated both the close 24 and 32 icon in order to have them take more space. This might impact the look of some of your features. Keep an eye open.
 
