@@ -1,4 +1,4 @@
- ## @orbit-ui/react-components [breaking]
+## @orbit-ui/react-components [breaking]
 
 ### Popper [new]
 - This component is a wrapper on top of [PopperJs](https://popper.js.org/) to make components that pop things. [#110](https://github.com/gsoft-inc/sg-orbit/issues/110)
@@ -37,7 +37,7 @@
 - Added `wrapperStyle` prop.
 - Support for actions have been removed. As far as we know it wasn't used by any apps and the designers will not add them future designs.
 
-## @orbit-ui/semantic-ui-theme [tbd]
+## @orbit-ui/semantic-ui-theme [breaking]
 
 ### Icons [minor]
 - Updated both the close 24 and 32 icon in order to have them take more space. This might impact the look of some of your features. Keep an eye open.
