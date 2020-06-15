@@ -16,6 +16,7 @@
 - Renamed `useDefaultResultsFetcher` to `withDefaultResultsFetcher` to avoid confusion with React hooks naming convention.
 - Handlers no longer provide the `props` as the last argument.
 - Added an `input` prop for TextInput shorthand.
+- Fix loading indicator issue when pressing backspace [#378](https://github.com/gsoft-inc/sg-orbit/issues/378)
 
 ### MultiSelect [breaking]
 - Renamed for `TagsPicker`
