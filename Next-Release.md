@@ -6,4 +6,4 @@
 ## @orbit-ui/semantic-ui-theme [minor]
 
 ### Theme [minor]
-- [364](https://github.com/gsoft-inc/sg-orbit/issues/364) All texts defaults to marine 500, all texts now defaults to marine500.
+- All texts defaults to marine 500, all texts now defaults to marine500. [#364](https://github.com/gsoft-inc/sg-orbit/issues/364)
