@@ -14,6 +14,9 @@
 
 ### Tag (previously called Label) [breaking]
 - A tag now accept a `dot` prop instead of a `tag` prop.
+- `circular` variant is not supported anymore. Use a Badge instead.
+
+### Badge [new]
 
 ### Dot [new]
 - New Dot component replacing what was the Tag component
