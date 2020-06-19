@@ -1,6 +1,6 @@
 ## @orbit-ui/react-components [breaking]
 
-### Major renaming regarding Tag and Label.
+### *MAJOR* renaming regarding Tag and Label [breaking]
 * What was considered a Tag, which basically a colored dot is now available as the new Dot component.
 * A Tag component is now what was a Label component
 * A Badge is a new component which is more or less like a Tag but not actionnable (e.g. no button)
