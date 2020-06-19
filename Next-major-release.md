@@ -1,9 +1,9 @@
 ## @orbit-ui/react-components [breaking]
 
-Major renaming regarding Tag and Label.
-What was considered a Tag, which basically a colored dot is now available from the new Dot component.
-A Tag component is now what was the Label component
-A Badge is a new component which is more or less like a Tag but not actionnable (e.g. no button)
+### Major renaming regarding Tag and Label.
+* What was considered a Tag, which basically a colored dot is now available from the new Dot component.
+* A Tag component is now what was the Label component
+* A Badge is a new component which is more or less like a Tag but not actionnable (e.g. no button)
 
 ### Popper [breaking]
 - Removed `toggleHandler` prop from AutoControlledPopper.
