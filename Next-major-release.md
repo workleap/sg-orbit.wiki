@@ -12,5 +12,8 @@
 ### Button [breaking]
 - A button now accept a `dot` prop instead of a `tag` prop.
 
+### Tag (previously called Label) [breaking]
+- A tag now accept a `dot` prop instead of a `tag` prop.
+
 ### Dot [new]
 - New Dot component replacing what was the Tag component
