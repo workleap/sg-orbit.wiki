@@ -9,5 +9,8 @@
 ### Popper [breaking]
 - Removed `toggleHandler` prop from AutoControlledPopper.
 
+### Button [breaking]
+- A button now accept a `dot` prop instead of a `tag` prop.
+
 ### Dot [new]
 - New Dot component replacing what was the Tag component
