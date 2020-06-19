@@ -7,7 +7,7 @@
 * Label doesn't exist anynore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
 
 ### Popper [breaking]
-- Removed `toggleHandler` prop from AutoControlledPopper.
+- Removed `toggleHandler` prop from `AutoControlledPopper`.
 
 ### Button [breaking]
 - A button now accept a `dot` prop instead of a `tag` prop.
