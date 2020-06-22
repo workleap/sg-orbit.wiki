@@ -19,6 +19,3 @@
 
 ### Badge [new]
 - Similar to a Tag but doesn't support button and can be embedded into another component.
-
-### Dot [new]
-- New Dot component replacing what was the Tag component
