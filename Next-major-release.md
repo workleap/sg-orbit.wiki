@@ -19,4 +19,3 @@
 - Removed sizes `mini` & `tiny`
 
 ### Badge [new]
-- Similar to a Tag but doesn't support button and can be embedded into another component.
