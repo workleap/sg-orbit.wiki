@@ -2,8 +2,8 @@
 
 ### *MAJOR* renaming regarding Tag and Label [breaking]
 * A Tag component is what was a Label component with a few changes.
-* A Badge is a new component which is more or less like a Tag but not actionnable (e.g. no button)
-* Label doesn't exist anynore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
+* A Badge is a new component which replace the former Tag component (and do more)
+* Label doesn't exist anymore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
 
 ### Badge [new]
 - Replace the former Tag component version representing a dot and the Count component.
