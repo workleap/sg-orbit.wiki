@@ -12,7 +12,8 @@
 - Removed `toggleHandler` prop from AutoControlledPopper.
 
 ### Button [breaking]
-- A button now accept a `dot` prop instead of a `tag` prop.
+- `tag` prop have been renamed to `dot`.
+- `label` prop have been renamed to `badge`.
 
 ### Count [deprecated]
 - Use an inline Badge instead.
@@ -23,5 +24,3 @@
 - `icon` & `iconPosition` have been replace by `leftIcon` and `rightIcon`.
 - Cannot be embedded into another component, use a Badge instead.
 - Removed sizes `mini` & `tiny`
-
-### Badge [new]
