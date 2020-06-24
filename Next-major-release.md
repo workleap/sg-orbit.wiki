@@ -1,6 +1,6 @@
 ## @orbit-ui/react-components [breaking]
 
-### *MAJOR* Tag, Label & Count have been replaced by Tag (very different) & Badge [breaking]
+### *MAJOR* Tag, Label & Count components have been replaced by Tag (very different) & Badge [breaking]
 * A Tag component is what was a Label component with a few changes.
 * A Badge is a new component which replace the former Tag  and Count components (and do more)
 * Label doesn't exist anymore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
