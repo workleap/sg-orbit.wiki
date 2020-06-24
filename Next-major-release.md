@@ -5,11 +5,17 @@
 * A Badge is a new component which is more or less like a Tag but not actionnable (e.g. no button)
 * Label doesn't exist anynore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
 
+### Badge [new]
+- Replace the former Tag component version representing a dot and the Count component.
+
 ### Popper [breaking]
 - Removed `toggleHandler` prop from AutoControlledPopper.
 
 ### Button [breaking]
 - A button now accept a `dot` prop instead of a `tag` prop.
+
+### Count [deprecated]
+- Use an inline Badge instead.
 
 ### Tag (previously called Label) [breaking]
 - `circular` variant is not supported anymore. Use a Badge instead.
