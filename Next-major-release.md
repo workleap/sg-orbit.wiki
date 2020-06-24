@@ -23,4 +23,7 @@
 - `naked` is not supported anymore since you don't need it after we rewrote the whole CSS. Remove the prop and it should still render the same.
 - `icon` & `iconPosition` have been replace by `leftIcon` and `rightIcon`.
 - Cannot be embedded into another component, use a Badge instead.
-- Removed sizes `mini` & `tiny`
+- Removed `mini` & `tiny` size.
+
+### Checkbox, Radio, Toggle [breaking]
+- `text` prop have been renamed to `label`.
