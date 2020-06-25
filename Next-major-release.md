@@ -1,6 +1,8 @@
 ## @orbit-ui/react-components [breaking]
 
-### *MAJOR* Tag, Label & Count components have been replaced by Tag (very different) & Badge [breaking]
+Shorthands have been deprecated. Shorthands are a way of defining a component with a shorter way. This is still possible to define partial sub component through "composition". For exemple a `<TextInput />` component still accept a Button with a minimal set of props and take care of the rest. Instead of shorthands we now call it "composition". What have been deprecated is the ability to define what use to be a shorthand with an alternate syntax like an object literal. We did feel like it was a cool feature but while the toolkit becomes more mature we discovered limitations that we were not willing to deal with. Since it was not widely used, we decided to remove it instead of working through the constraints that comes with it.
+
+Tag, Label & Count components have been replaced by Tag (very different) & Badge [breaking]
 * A Tag component is what was a Label component with a few changes.
 * A Badge is a new component which replace the former Tag  and Count components (and do more)
 * Label doesn't exist anymore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
