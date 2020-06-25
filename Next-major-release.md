@@ -22,6 +22,7 @@
 - `circular` variant is not supported anymore. Use a Badge instead.
 - `naked` is not supported anymore since you don't need it after we rewrote the whole CSS. Remove the prop and it should still render the same.
 - `icon` & `iconPosition` have been replace by `leftIcon` and `rightIcon`.
+- `compact` is not supported anymore.
 - Cannot be embedded into another component, use a Badge instead.
 - Removed `mini` & `tiny` size.
 
