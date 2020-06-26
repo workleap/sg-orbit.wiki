@@ -1,4 +1,4 @@
-## @orbit-ui/semantic-ui-theme [breaking]
+## @orbit/icons [breaking]
 
 ### Icons [breaking]
 
