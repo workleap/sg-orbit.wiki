@@ -6,7 +6,6 @@
 - Added a Setting icon.
 - Added an GuestAdd icon.
 - Added a GuestRemove icon.
-- Added a Dot icon.
 - Renamed Arrow to Chevron.
 - Renamed Close to Cross.
 - Renamed Reminder to EmailReminder.
