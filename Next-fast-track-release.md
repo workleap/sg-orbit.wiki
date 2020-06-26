@@ -4,7 +4,6 @@
 
 - Added a Dash Icon.
 - Added a CheckCircle icon.
-- Added a Collapse icon.
 - Added a Slash icon.
 - Added a Setting icon.
 - Added an GuestAdd icon.
