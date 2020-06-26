@@ -1,7 +1,5 @@
 ## @orbit/icons [breaking]
 
-### Icons [breaking]
-
 - Added a Dash Icon.
 - Added a CheckCircle icon.
 - Added a Slash icon.
@@ -17,7 +15,6 @@
 - Renamed RemoveUser to to UserRemove.
 - Renamed Garbage to Trash.
 - Renamed Variation to Carret.
-- Renamed Notification to Bell.
 - Deprecated Sorting use a ```rotated``` Arrow.
 - Deprecated Compare use Sort.
 - Added a bunch of 24px variation of icons, this should'nt affect you if you use the Icon component.
