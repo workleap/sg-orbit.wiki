@@ -11,6 +11,8 @@
 - Added a GuestRemove icon.
 - Added a Dot icon.
 - Renamed Arrow to Chevron.
+- Renamed Reminder to EmailReminder.
+- Renamed Communication to Email.
 - Renamed AddUser to to UserAdd.
 - Renamed RemoveUser to to UserRemove.
 - Renamed Garbage to Trash.
