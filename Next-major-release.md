@@ -25,8 +25,9 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 - `circular` variant is not supported anymore. Use a Badge instead.
 - `naked` is not supported anymore since you don't need it after we rewrote the whole CSS. Remove the prop and it should still render the same.
 - `icon` & `iconPosition` have been replace by `iconLeft` and `iconRight`.
-- `tag` & `label` have been replace by `badgeLeft` and `badgeRight`
+- `tag` & `label` have been replace by `badgeLeft` and `badgeRight`.
 - `compact` is not supported anymore.
+- `basic` have been replace by a `variant` prop. The equivalent of `basic` is now `variant="outline"`.
 - Cannot be embedded into another component, use a Badge instead.
 - Removed `mini` & `tiny` size.
 
