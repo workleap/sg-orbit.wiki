@@ -16,8 +16,7 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 - Removed `toggleHandler` prop from AutoControlledPopper.
 
 ### Button [breaking]
-- `tag` prop have been renamed to `dot`.
-- `label` prop have been renamed to `badge`.
+- `tag` & `label` have been replace by `badgeLeft` and `badgeRight`.
 
 ### Count [deprecated]
 - Use an inline Badge instead.
@@ -25,7 +24,8 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### Tag (previously called Label) [breaking]
 - `circular` variant is not supported anymore. Use a Badge instead.
 - `naked` is not supported anymore since you don't need it after we rewrote the whole CSS. Remove the prop and it should still render the same.
-- `icon` & `iconPosition` have been replace by `leftIcon` and `rightIcon`.
+- `icon` & `iconPosition` have been replace by `iconLeft` and `iconRight`.
+- `tag` & `label` have been replace by `badgeLeft` and `badgeRight`
 - `compact` is not supported anymore.
 - Cannot be embedded into another component, use a Badge instead.
 - Removed `mini` & `tiny` size.
