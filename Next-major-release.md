@@ -34,3 +34,7 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 
 ### Checkbox, Radio, Toggle [breaking]
 - `text` prop have been renamed to `label`.
+
+## Foundations [Breaking]
+
+- `outline` class has been removed, please set it in app if needed.
