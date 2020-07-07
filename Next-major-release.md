@@ -12,6 +12,9 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### Badge [new]
 - Replace the former Tag component version representing a dot and the Count component.
 
+### Lozenge [new]
+- New textual badge mainly used to show a status.
+
 ### Popper [breaking]
 - Removed `toggleHandler` prop from AutoControlledPopper.
 
@@ -35,6 +38,9 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### Checkbox, Radio, Toggle [breaking]
 - `text` prop have been renamed to `label`.
 
-## Foundations [Breaking]
+### Dropdown [breaking]
+- The same features and configuration is available with a new super declarative style.
+- `title` and `icon` props are not configurable anymore on the Dropdown component. Set a `Dropdown.BasicTrigger` instead.
 
+## Foundations [Breaking]
 - `outline` class has been removed, please set it in app if needed.
