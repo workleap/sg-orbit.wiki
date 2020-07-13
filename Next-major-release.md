@@ -21,6 +21,7 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### Button [breaking]
 - `tag` & `label` have been replace by `badgeLeft` and `badgeRight`.
 - A button shouldn't be used as an actionnable Tag anymore (Group Purpose), render a Tag component as a `button` instead.
+- `icon` & `iconPosition` have been replaced by `iconLeft` and `iconRight`. For a button rendering a standalone icon, use an IconButton instead.
 
 ### Count [deprecated]
 - Use an inline Badge instead.
