@@ -48,7 +48,7 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 - Dropdown.Item `icon` prop have been replaced by `iconLeft` and `iconRight`. Replace `icon` by `iconLeft`.
 
 ### Toggle [minor]
-- Renamed the component to Switch but the Toggle alias still exist for now. Still, we recommend that you update to Switch.
+- Renamed the component to Switch but a Toggle alias have been introduced. Still, we do recommend that you update to Switch since the alias will be deprecated in a future release.
 
 ## Foundations [Breaking]
 - `outline` class has been removed, please set it in app if needed.
