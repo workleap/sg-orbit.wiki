@@ -47,5 +47,8 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 - `title` and `icon` props are not configurable anymore on the Dropdown component. Set a `Dropdown.BasicTrigger` instead.
 - Dropdown.Item `icon` prop have been replaced by `iconLeft` and `iconRight`. Replace `icon` by `iconLeft`.
 
+### Toggle [minor]
+- Renamed the component to Switch but the Toggle alias still exist for now. Still, we recommend that you update to Switch.
+
 ## Foundations [Breaking]
 - `outline` class has been removed, please set it in app if needed.
