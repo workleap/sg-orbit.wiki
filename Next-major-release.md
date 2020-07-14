@@ -29,6 +29,9 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### ButtonGroup [breaking]
 - Full rewrite
 
+### ToggleButton [new]
+- Button with a selected state.
+
 ### Count [deprecated]
 - Use an inline Badge instead.
 
