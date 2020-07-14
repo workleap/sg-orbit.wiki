@@ -22,6 +22,9 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 - `tag` & `label` have been replace by `badgeLeft` and `badgeRight`.
 - A button shouldn't be used as an actionnable Tag anymore (Group Purpose), render a Tag component as a `button` instead.
 - `icon` & `iconPosition` have been replace by `iconLeft` and `iconRight`. For a button rendering a standalone icon, use an IconButton instead.
+- `primary` & `secondary` props have been replaced by `color="primary"` and `color="secondary"`.
+- `basic` prop have been replaced by `variant="outline"`.
+- `ghost` and `link` have been replaced by `variant="ghost"` and `variant="link"`. 
 
 ### ButtonGroup [breaking]
 - Full rewrite
