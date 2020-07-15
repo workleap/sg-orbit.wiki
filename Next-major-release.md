@@ -32,6 +32,9 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### ToggleButton [new]
 - Button with a selected state.
 
+### ToggleButtonGroup [new]
+- Toggle buttons group allowing exclusive or multiple selection.
+
 ### Count [deprecated]
 - Use an inline Badge instead.
 
