@@ -51,13 +51,14 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 ### Checkbox, Radio, Toggle [breaking]
 - `text` prop have been renamed to `label`.
 
+### Toggle -> Switch [breaking]
+- Renamed the component to Switch but a Toggle alias have been introduced. Still, we do recommend that you update to Switch since the alias will be deprecated in a future release.
+- `checked` have been renamed to `on`.
+
 ### Dropdown [breaking]
 - The same features and configuration is available with a new super declarative style.
 - `title` and `icon` props are not configurable anymore on the Dropdown component. Set a `Dropdown.BasicTrigger` instead.
 - Dropdown.Item `icon` prop have been replaced by `iconLeft` and `iconRight`. Replace `icon` by `iconLeft`.
-
-### Toggle [minor]
-- Renamed the component to Switch but a Toggle alias have been introduced. Still, we do recommend that you update to Switch since the alias will be deprecated in a future release.
 
 ## Foundations [Breaking]
 - `outline` class has been removed, please set it in app if needed.
