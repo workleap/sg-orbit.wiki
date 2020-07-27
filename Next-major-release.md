@@ -9,6 +9,8 @@ Tag, Label & Count components have been replaced by Tag (very different) & Badge
 * A Badge is a new component which replace the former Tag  and Count components (and do more)
 * Label doesn't exist anymore since it was confusing. In HTML, a label is supposed to be a text associated with an input element.
 
+### `autofocus` prop have been renamed to `autoFocus`
+
 ### Badge [new]
 - Replace the former Tag component version representing a dot and the Count component.
 
