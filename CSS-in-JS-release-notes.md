@@ -96,7 +96,13 @@ Orbit legacy CSS normalize have been removed. Still, we do need to normalize our
 
 ### Responsive
 
-Our new CSS in JS implementation have unlock 
+Our new CSS in JS implementation have unlock the possibility of adding a super intuitive responsive syntax.
+
+All Orbit style props support an alternative responsive syntax to configure up to 5 responsive values per props. For more informations about the available breakpoints and the responsive syntax have a look at [OUR RESPONSIVE DOCUMENTATION].
+
+Here's a quick example:
+
+```
 
 ### Layout components
 
