@@ -14,7 +14,7 @@
 
 > The purpose of `@orbit-ui/tachyons` is to help apps progressively migrate from Tachyons to CSS in JS. The package includes Orbit legacy customized version of the Tachyons atomic CSS library and Orbit legacy CSS normalize. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
 
-### Addition
+### Additions
 
 * `@orbit-ui/css` is a new package which contains ShareGate font and some CSS to bootstrap an app with Orbit.
 * `@orbit-ui/components` and `@sharegate/orbit-ui` packages are also new.
@@ -83,3 +83,25 @@
 * `<Row>` component doesn't exist anymore. Use an `<Inline>` or `<Grid>` component instead.
 
 ## What's new?
+
+### CSS in JS
+
+As stated earlier Tachyons have been deprecated. 
+
+### Responsive
+
+Our new CSS in JS implementation have unlock 
+
+### Layout components
+
+New layout container components have been added to Orbit:
+
+* [Grid](https://orbit.sharegate.design/?path=/docs/grid--areas) for [CSS grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) layout.
+* [Flex](https://orbit.sharegate.design/?path=/docs/flex--horizontal) for [CSS flex](https://developer.mozilla.org/en-US/docs/Glossary/Flex_Container) layout.
+* [Inline](https://orbit.sharegate.design/?path=/docs/flex--horizontal#inline), for super easy horizontal flex layout.
+* [Stack](https://orbit.sharegate.design/?path=/docs/flex--horizontal#stack), for super easy vertical flex layout.
+
+### Sizing scale
+
+Previously all spacing and dimensions properties were using the same [Spacing scale](https://orbit.sharegate.design/?path=/docs/spacing--page). The Spacing scale was never matching ShareGate apps dimensions needs. Therefore, we added a new [Sizing scale](https://orbit.sharegate.design/?path=/docs/sizing--page) which is more appropriate for properties like `width` and `height`.
+
