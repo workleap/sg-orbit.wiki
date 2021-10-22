@@ -48,7 +48,7 @@ Sorry if this is all confusing, here's a TLDR of what you should do in your proj
 
 ### Buttons
 
-* In preparation for the new DA, the buttons components "variant" and "color" props have been merge into a single "variant" prop and. The variations have been reduced to "primary", "secondary", "tertiary" and "danger".
+* In preparation of the new DA, the buttons components "variant" and "color" props have been merge into a single "variant" prop and. The variations have been reduced to "primary", "secondary", "tertiary" and "danger".
    * "primary" is a solid button with a pill shape and a primary background color
    * "secondary" is an outline button
    * "tertiary" is a ghost button
