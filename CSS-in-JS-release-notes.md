@@ -10,7 +10,7 @@
 
 ### Repurposed
 
-* `@orbit-ui/tachyons` have been moved out of Orbit repository (and Orbit bundle package) and repurposed as a legacy package.
+* `@orbit-ui/tachyons` have been moved out of Orbit repository (and Orbit bundle package) and repurposed as a legacy package to favor a new CSS in JS approach.
 
 > The purpose of `@orbit-ui/tachyons` is to help apps progressively migrate from Tachyons to CSS in JS. The package includes Orbit legacy customized version of the Tachyons atomic CSS library and Orbit legacy CSS normalize. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
 
@@ -86,11 +86,44 @@
 
 ### CSS in JS
 
-As stated earlier Tachyons have been deprecated. 
+As stated earlier Tachyons have been deprecated in favor of a CSS in JS approach. Tachyons have been of great services but a few problems were persisting.
+
+* The library was not maintained anymore and new CSS features were not added.
+* Tachyons CLI was not maintained anymore and rely on an old version of PostCSS which is incompatible with the new PostCSS stack.
+* Tachyons learning curve have always been high for newcomers. Furthermore, it was accentuted everytime we added new custom classes to our customized version of Tachyons.
+* Documentation was split on Tachyons original website and Orbit website.
+
+Rewriting Orbit to TypeScript opened the door to CSS in JS. You can now apply style to an element by adding CSS property directly on your React component. All CSS properties are discovererable with TypeScript intellisense. 
+
+That's neat! But what is even neater (is it a thing!?!) is that TypeScript intellisense will also suggest all Orbit CSS foundation values applicable to that CSS property. 
+
+Writing CSS have never been easier.
+
+Here's a few example:
+
+```
+<Div backgroundColor="sunray-10">
+   Hello world!
+</Div>
+
+<Div width={10}>
+   Hello world!
+</Div>
+
+<Div border="cloud-10">
+   Hello world!
+</Div>
+
+<Div paddingX={4}>
+   Hello world!
+</Div>
+```
+
+You can find the styled system documentation [HERE].
 
 ### CSS Normalize
 
-Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elementsg. We always felt like globally normalizing ALL the elements was not the right way to do it. Only our OWN elements should be affected by our normalize code. We never did it felt quite to ask developers to manually add a normalizing class to every HTML elements they add. Our new CSS in JS initiative already required to introduce Orbit own's HTML element components. Therefore we rode the bus and also added scoped CSS normalize to these components.
+Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elements. We always felt like globally normalizing ALL the elements was not the right way to do it. Only our OWN elements should be affected by our normalize code. We never did it felt quite to ask developers to manually add a normalizing class to every HTML elements they add. Our new CSS in JS initiative already required to introduce Orbit own's HTML element components. Therefore we rode the bus and also added scoped CSS normalize to these components.
 
 > To benefit from Orbit CSS normalize, make sure you prefer Orbit HTML elements components to native DOM elements.
 
