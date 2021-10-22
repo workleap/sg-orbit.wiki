@@ -178,7 +178,6 @@ const SpaceTheme: OrbitTheme = {
             ...
         },
         light: {
-            /* Background */
             "bg-alias-1": "$white",
             "bg-alias-1-hover": "$cloud-1",
             ...
