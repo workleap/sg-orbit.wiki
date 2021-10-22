@@ -19,7 +19,7 @@
 * `@orbit-ui/css` is a new package which contains ShareGate font and some CSS to bootstrap an app with Orbit.
 * `@orbit-ui/components` and `@sharegate/orbit-ui` packages are also new.
 
-> The [installation instructions](https://orbit.sharegate.design/) have been updated to reflect all these changes. Please have a look.
+> The [installation instructions](https://orbit.sharegate.design/?path=/docs/installation--page) have been updated to reflect all these changes. Please have a look.
 
 > All imports for Orbit components should now be done from `@sharegate/orbit-ui` instead of `@orbit-ui/react-components`.
 
@@ -31,6 +31,28 @@
   * Orbit Shadows are now expression with sequential numbers from 1 to 4 instead of 100, 200, 300, 400.
 * All Orbit foundation variables have been renamed, please have a look at the following documentation.
 * Widths and Heights are now using a new Sizing scale instead of the Spacing scale.
+
+## Components breaking changes
+
+* `@orbit-ui/react-components` have been renamed to `@orbit-ui/components`.
+* All components import should now be done from `@sharegate/orbit-ui`.
+* The "as" prop have been deprecrated for all components. Use the `as()` function instead. For more information, [have a look at the `as()` function documentation](https://orbit.sharegate.design/?path=/docs/as--page).
+
+### Buttons
+
+* In preparation for the new DA, the buttons components "variant" and "color" props have been merge into a single "variant" prop and. The variations have been reduced to "primary", "secondary", "tertiary" and "danger".
+   * "primary" is a solid button with a pill shape and a primary background color
+   * "secondary" is an outline button
+   * "tertiary" is a ghost button
+   * "danger" is a solid button with a pill shape and a red background color
+* `<IconButton>` now have a circular shape by default.
+
+### Image
+
+* The `fit` prop have been renamed to `objectFit`.
+* The `position` prop have been renamed to `objectPosition`.
+* The `size` prop have been removed.
+
 
 
 
