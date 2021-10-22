@@ -140,9 +140,110 @@ To enable the styling of native HTML elements we added a new set of Orbit compon
 
 You can find the styled system documentation [HERE].
 
+#### Theming
+
+Instead of harcoding the foundation values in Orbit, with our new approach, this is now the app who provide the theme values to Orbit. To do so, we introduced a concept of theme object.
+
+A theme object must extends the `OrbitTheme` TypeScript type. You can define your own theme or use a theme provided by Orbit.
+
+Define your own theme:
+
+```
+const SpaceTheme: OrbitTheme = {
+    name: "space-theme",
+    sizing: [".75rem", "1rem", ...],
+    space: [".25rem", ".5rem", ...],
+    fontSizes: {
+        1: ".625rem",
+        2: ".75rem",
+        ....
+    },
+    fontWeights: ["400", "500", "600"],
+    lineHeights: [1, 1.2, 1.25, 1.3333333, 1.454595, 1.5],
+    borderRadii: [".125rem", ".25rem", ".5rem", "1rem"],
+    colors: {
+        common: {
+            white: "#FFF",
+            black: "#000",
+            marine: [
+                "hsla(222, 100%, 96%, 1)",
+                "hsla(222, 26%, 79%, 1)",
+                ...
+            ],
+            sunray: [
+                "hsla(38, 100%, 95%, 1)",
+                "hsla(39, 97%, 85%, 1)",
+                ...
+            ],
+            ...
+        },
+        light: {
+            /* Background */
+            "bg-alias-1": "$white",
+            "bg-alias-1-hover": "$cloud-1",
+            ...
+        },
+        dark: {
+            "bg-alias-1": "#2B2F3C",
+            "bg-alias-1-hover": "$cloud-10",
+            ...
+        }
+    }
+};
+```
+
+Use Orbit pre-construct theme:
+
+```
+import { ApricotTheme } from "sharegate/orbit-ui";
+```
+
+Once you have a theme object, you can initialize your app:
+
+```
+import { createThemeVars, ApricotTheme, ThemeProvider } from "@sharegate/orbit-ui";
+import { render } from "react-dom";
+import App from "./App";
+
+createThemeVars([ApricotTheme]);
+
+render(
+    <ThemeProvider theme={ApricotTheme} colorScheme="light">
+        <App />
+    </ThemeProvider>,
+    document.getElementById("root")
+);
+```
+
+You could use the theme object values directly in your JavaScript code:
+
+```
+<Div padding={SpaceTheme.spacing[2]}>
+    Hello world!
+</Div>
+```
+
+When you don't have access to the theme object, you can retrieve a `ThemeAccessor` instance from the `ThemeContext` by using the `useThemeContext` hook:
+
+```
+import { useThemeContext } from "sharegate/orbit-ui";
+
+...
+
+const { themeAccessor } = useThemeContext();
+
+return (
+   <Div padding={themeAccessor.getSizing(3)}>
+       Hello world!
+   </Div>
+)
+```
+
+Of course, using the theme object like this is totally optional.
+
 ### CSS Normalize
 
-Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elements. We always felt like globally normalizing ALL the elements was not the right way to do it. Only our OWN elements should be affected by our normalize code. We never did it felt quite to ask developers to manually add a normalizing class to every HTML elements they add. Our new CSS in JS initiative already required to introduce Orbit own's HTML element components. Therefore we rode the bus and also added scoped CSS normalize to these components.
+Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elements. We always felt like globally normalizing ALL the elements was not the right way to do it. Only our OWN elements should be affected by our normalize code. We never did it felt quite to ask developers to manually add a normalizing class to every HTML elements they add. Our new CSS in JS initiative already required to introduce Orbit own's HTML element components. Therefore we rode the bus and also added scoped CSS normalize to Orbit HTML elements components.
 
 > To benefit from Orbit CSS normalize, make sure you prefer Orbit HTML elements components to native DOM elements.
 
