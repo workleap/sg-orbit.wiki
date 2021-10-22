@@ -53,6 +53,33 @@
 * The `position` prop have been renamed to `objectPosition`.
 * The `size` prop have been removed.
 
+### Illustration
 
+* The `color` prop have been removed. Use the `backgroundColor` prop instead.
 
+### Lozenge
 
+* The `color` prop have been renamed to `variant`.
+
+### TextLink
+
+* The `color` prop have been renamed to `variant`.
+  * The "inherit" value is not available anymore. If you need a `<TextLink>` to inherit it's parent color, use `color="inherit"` instead.
+
+### Paragraph
+
+* The `<P>` component is not an alias for `<Paragraph>` anymore. It's now the equivalent of a native HTML P element. Do not use `<P>` as a `<Paragraph>` alias anymore.
+
+### Accordion
+
+* The `<Accordion>` component now accept an `<Heading>` component instead of an `<Header>` component. Provide either a `<H1>`, `<H2>`, `<H3>`, `<H4>`, `<H5>` or `<H6>` components to an `<Accordion>` component.
+
+### Heading
+
+* `<H1>`, `<H2>`, `<H3>`, `<H4>`, `<H5>`, `<H6>` components doesn't have a default size anymore.
+
+### Row
+
+* `<Row>` component doesn't exist anymore. Use an `<Inline>` or `<Grid>` component instead.
+
+## What's new?
