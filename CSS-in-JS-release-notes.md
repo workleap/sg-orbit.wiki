@@ -244,7 +244,7 @@ For more information about theming, have a look at the [THEME DOCUMENTATION].
 
 ### CSS Normalize
 
-Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elements. We always felt like globally normalizing ALL the elements was not the right way to do it. Only our OWN elements should be affected by our normalize code. We never did it felt quite to ask developers to manually add a normalizing class to every HTML elements they add. Our new CSS in JS initiative already required to introduce Orbit own's HTML element components. Therefore we rode the bus and also added scoped CSS normalize to Orbit HTML elements components.
+Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elements. Globally normalizing ALL the elements never felt right. Only our OWN elements should be affected by our normalize code. It was hard to achieve before but now with our CSS in JS initiative introducing HTML elements component to Orbit, we can easily scope CSS normalize code to those components.
 
 > To benefit from Orbit CSS normalize, make sure you prefer Orbit HTML elements components to native DOM elements.
 
