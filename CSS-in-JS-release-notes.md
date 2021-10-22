@@ -97,11 +97,12 @@ Sorry if this is all confusing, here's a TLDR of what you should do in your proj
 As stated earlier Tachyons have been deprecated in favor of a CSS in JS approach. Tachyons have been of great services but a few problems were persisting.
 
 * The library was not maintained anymore and new CSS features were not added.
-* Tachyons CLI was not maintained anymore and rely on an old version of PostCSS which is incompatible with the new PostCSS stack.
+* Using custom style values is not trivial.
+* Tachyons CLI is not maintained anymore and rely on an old version of PostCSS which is incompatible with the new PostCSS stack.
 * Tachyons learning curve have always been high for newcomers. Furthermore, it was accentuted everytime we added new custom classes to our customized version of Tachyons.
-* Documentation was split on Tachyons original website and Orbit website.
+* Documentation is split on Tachyons original website and Orbit website.
 
-Rewriting Orbit to TypeScript opened the door to CSS in JS. You can now apply style to an element by adding CSS property directly on your React component. All CSS properties are discovererable with TypeScript intellisense. 
+Rewriting Orbit to TypeScript opened a door to CSS in JS. You can now apply style to an element by adding CSS property directly on your React component. All CSS properties are discovererable with TypeScript intellisense. 
 
 That's neat! But what is even neater (is it a thing!?!) is that TypeScript intellisense will also suggest all Orbit CSS foundation values applicable to that CSS property. 
 
@@ -150,7 +151,7 @@ You can find the styled system documentation [HERE].
 
 #### Theming
 
-Instead of harcoding the foundation values in Orbit our new approach is to get Orbit foundation values from the app. To do so, we introduced a concept of theme object.
+Instead of harcoding the foundation values in Orbit our new approach is to get Orbit foundation values from the app. To do so, we introduced [a concept of theme object](https://orbit.sharegate.design/?path=/story/theme-reference--page).
 
 A theme object must extends the `OrbitTheme` TypeScript type. You can define your own theme or use a theme provided by Orbit.
 
@@ -199,7 +200,7 @@ render(
 );
 ```
 
-You could use the theme object values directly in your JavaScript code:
+You can use the theme object values directly in your JavaScript code:
 
 ```
 <Div padding={SpaceTheme.spacing[2]}>
@@ -225,7 +226,7 @@ return (
 
 Of course, using the theme object like this is totally optional.
 
-For more information about theming, have a look at the [THEME DOCUMENTATION].
+For more information about theming, have a look at the [theming documentation](https://orbit.sharegate.design/?path=/story/styled-system--page#theming).
 
 ### CSS Normalize
 
@@ -237,7 +238,7 @@ Orbit legacy CSS normalize have been removed. Still, we do need to normalize our
 
 Orbit new CSS in JS implementation enables the addition of a new intuitive syntax for responsive breakpoints.
 
-All Orbit style props support an alternative responsive syntax to configure up to 5 responsive values per props. For more informations about the available breakpoints and the responsive syntax have a look at [OUR RESPONSIVE DOCUMENTATION].
+All Orbit style props support an alternative responsive syntax to configure up to 5 responsive values per props. For more informations about the available breakpoints and the responsive syntax have a look at [Orbit responsive styles documentation](https://orbit.sharegate.design/?path=/story/styled-system--page#responsive-styles).
 
 Here's a quick example:
 
