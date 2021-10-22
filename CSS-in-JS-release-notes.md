@@ -103,6 +103,10 @@ All Orbit style props support an alternative responsive syntax to configure up t
 Here's a quick example:
 
 ```
+<Div backgroundColor={{ base: "sunray-10", md: "primary-10", xl: "#008080" }}>
+  Hello world!
+</Div>
+```
 
 ### Layout components
 
