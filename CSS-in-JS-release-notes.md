@@ -157,46 +157,23 @@ A theme object must extends the `OrbitTheme` TypeScript type. You can define you
 Define your own theme:
 
 ```
-const SpaceTheme: OrbitTheme = {
-    name: "space-theme",
-    sizing: [".75rem", "1rem", ...],
-    space: [".25rem", ".5rem", ...],
-    fontSizes: {
-        1: ".625rem",
-        2: ".75rem",
-        ....
-    },
-    fontWeights: ["400", "500", "600"],
-    lineHeights: [1, 1.2, 1.25, 1.3333333, 1.454595, 1.5],
-    borderRadii: [".125rem", ".25rem", ".5rem", "1rem"],
-    colors: {
-        common: {
-            white: "#FFF",
-            black: "#000",
-            marine: [
-                "hsla(222, 100%, 96%, 1)",
-                "hsla(222, 26%, 79%, 1)",
-                ...
-            ],
-            sunray: [
-                "hsla(38, 100%, 95%, 1)",
-                "hsla(39, 97%, 85%, 1)",
-                ...
-            ],
+import { createTheme } from "@sharegate/orbit-ui";
+
+const SpaceTheme = createTheme({
+   name: "space-theme",
+   boxShadows: { ... },
+   colors: {
+        white: "#FFF",
+        black: "#000",
+        primary: [
+            "hsla(174, 61%, 94%, 1)",
+            "hsla(173, 63%, 85%, 1)",
             ...
-        },
-        light: {
-            "bg-alias-1": "$white",
-            "bg-alias-1-hover": "$cloud-1",
-            ...
-        },
-        dark: {
-            "bg-alias-1": "#2B2F3C",
-            "bg-alias-1-hover": "$cloud-10",
-            ...
-        }
-    }
-};
+        ],
+        light: { ... }
+        dark: { ... }
+   }
+});
 ```
 
 Use Orbit pre-construct theme:
