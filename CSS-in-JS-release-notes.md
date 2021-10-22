@@ -21,7 +21,17 @@
 
 > The [installation instructions](https://orbit.sharegate.design/?path=/docs/installation--page) have been updated to reflect all these changes. Please have a look.
 
-> All imports for Orbit components should now be done from `@sharegate/orbit-ui` instead of `@orbit-ui/react-components`.
+### Summary
+
+Sorry if this is all confusing, here's a TLDR of what you should do in your project:
+
+* Remove all dependencies to `@orbit-ui/*`.
+* Add a dependency on `@sharegate/orbit-ui`.
+* If you still use Tachyons, add a dependency on `@orbit-ui/tachyons`.
+* Imports all Orbit components from `@sharegate/orbit-ui` instead of `@orbit-ui/react-components`.
+* Follow [Orbit installation instructions](https://orbit.sharegate.design/?path=/docs/installation--page) (also, optionnally follow [@orbit-ui/tachyons installation instructions](https://github.com/gsoft-inc/sg-orbit-tachyons)).
+
+Basically 
 
 ## Foundation breaking changes
 
@@ -142,7 +152,7 @@ You can find the styled system documentation [HERE].
 
 #### Theming
 
-Instead of harcoding the foundation values in Orbit our new approach is get Orbit foundation values from the app. To do so, we introduced a concept of theme object.
+Instead of harcoding the foundation values in Orbit our new approach is to get Orbit foundation values from the app. To do so, we introduced a concept of theme object.
 
 A theme object must extends the `OrbitTheme` TypeScript type. You can define your own theme or use a theme provided by Orbit.
 
@@ -194,7 +204,7 @@ const SpaceTheme: OrbitTheme = {
 Use Orbit pre-construct theme:
 
 ```
-import { ApricotTheme } from "sharegate/orbit-ui";
+import { ApricotTheme } from "@sharegate/orbit-ui";
 ```
 
 Once you have a theme object, you can initialize your app and provide a theme object to Orbit with `createThemeVars()` and `<ThemeProvider>`:
