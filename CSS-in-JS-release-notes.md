@@ -31,8 +31,6 @@ Sorry if this is all confusing, here's a TLDR of what you should do in your proj
 * Imports all Orbit components from `@sharegate/orbit-ui` instead of `@orbit-ui/react-components`.
 * Follow [Orbit installation instructions](https://orbit.sharegate.design/?path=/docs/installation--page) (also, optionnally follow [@orbit-ui/tachyons installation instructions](https://github.com/gsoft-inc/sg-orbit-tachyons)).
 
-Basically 
-
 ## Foundation breaking changes
 
 * All scales are now expressed with sequential numbers.
