@@ -8,7 +8,7 @@
 
 ### Repurposed
 
-- @orbit-ui/tachyons have been moved out of Orbit repository (and Orbit bundle package) and repurposed as a legacy packages. The package goal is to help apps progressively migrate from Tachyons to CSS in JS. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
+- @orbit-ui/tachyons have been moved out of Orbit repository (and Orbit bundle package) and repurposed as a legacy packages to help apps progressively migrate from Tachyons to CSS in JS. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
 
 ### Addition
 
