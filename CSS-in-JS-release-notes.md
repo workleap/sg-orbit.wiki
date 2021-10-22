@@ -108,6 +108,8 @@ Here's a quick example:
 </Div>
 ```
 
+Furthermore, all Orbit components are now responsive by default!
+
 ### Layout components
 
 New layout container components have been added to Orbit:
