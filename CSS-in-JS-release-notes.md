@@ -258,7 +258,7 @@ Orbit legacy CSS normalize have been removed. Still, we do need to normalize our
 
 ### Responsive
 
-Orbit new CSS in JS implementation enables the addition of a new super intuitive syntax for responsive breakpoints.
+Orbit new CSS in JS implementation enables the addition of a new intuitive syntax for responsive breakpoints.
 
 All Orbit style props support an alternative responsive syntax to configure up to 5 responsive values per props. For more informations about the available breakpoints and the responsive syntax have a look at [OUR RESPONSIVE DOCUMENTATION].
 
