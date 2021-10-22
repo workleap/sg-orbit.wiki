@@ -88,6 +88,12 @@
 
 As stated earlier Tachyons have been deprecated. 
 
+### CSS Normalize
+
+Orbit legacy CSS normalize have been removed. Still, we do need to normalize our HTML elementsg. We always felt like globally normalizing ALL the elements was not the right way to do it. Only our OWN elements should be affected by our normalize code. We never did it felt quite to ask developers to manually add a normalizing class to every HTML elements they add. Our new CSS in JS initiative already required to introduce Orbit own's HTML element components. Therefore we rode the bus and also added scoped CSS normalize to these components.
+
+> To benefit from Orbit CSS normalize, make sure you prefer Orbit HTML elements components to native DOM elements.
+
 ### Responsive
 
 Our new CSS in JS implementation have unlock 
