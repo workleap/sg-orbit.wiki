@@ -10,7 +10,9 @@
 
 ### Repurposed
 
-- @orbit-ui/tachyons have been moved out of Orbit repository (and Orbit bundle package) and repurposed as a legacy packages to help apps progressively migrate from Tachyons to CSS in JS. The package includes Orbit legacy customized version of the Tachyons atomic CSS library and Orbit legacy CSS normalize. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
+- @orbit-ui/tachyons have been moved out of Orbit repository (and Orbit bundle package) and repurposed as a legacy package.
+
+> The purpose of @orbit-ui/tachyons is to help apps progressively migrate from Tachyons to CSS in JS. The package includes Orbit legacy customized version of the Tachyons atomic CSS library and Orbit legacy CSS normalize. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
 
 ### Addition
 
