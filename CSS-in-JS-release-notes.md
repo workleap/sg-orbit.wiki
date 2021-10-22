@@ -21,7 +21,7 @@
 
 > The [installation instructions](https://orbit.sharegate.design/?path=/docs/installation--page) have been updated to reflect all these changes. Please have a look.
 
-### Summary
+### TLDR
 
 Sorry if this is all confusing, here's a TLDR of what you should do in your project:
 
