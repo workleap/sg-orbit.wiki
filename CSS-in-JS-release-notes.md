@@ -142,8 +142,6 @@ You can find the styled system documentation [HERE].
 
 #### Theming
 
-Instead of harcoding the foundation values in Orbit, with our new approach, this is now the app who provide the theme values to Orbit. To do so, we introduced a concept of theme object.
-
 Instead of harcoding the foundation values in Orbit our new approach is get Orbit foundation values from the app. To do so, we introduced a concept of theme object.
 
 A theme object must extends the `OrbitTheme` TypeScript type. You can define your own theme or use a theme provided by Orbit.
@@ -199,7 +197,7 @@ Use Orbit pre-construct theme:
 import { ApricotTheme } from "sharegate/orbit-ui";
 ```
 
-Once you have a theme object, you can initialize your app:
+Once you have a theme object, you can initialize your app and provide a theme object to Orbit with `createThemeVars()` and `<ThemeProvider>`:
 
 ```
 import { createThemeVars, ApricotTheme, ThemeProvider } from "@sharegate/orbit-ui";
