@@ -119,6 +119,25 @@ Here's a few example:
 </Div>
 ```
 
+To enable the styling of native HTML elements we added a new set of Orbit components:
+
+* `<A>`
+* `<Adress>`
+* `<Article>`
+* `<Aside>`
+* `<Button>`
+* `<Div>`
+* `<Footer>`
+* `<Header>`
+* `<Img>`
+* `<Input>`
+* `<List>`
+* `<Main>`
+* `<Nav>`
+* `<Section>`
+* `<Span>`
+* `<Table>`
+
 You can find the styled system documentation [HERE].
 
 ### CSS Normalize
