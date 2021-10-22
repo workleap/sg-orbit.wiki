@@ -12,7 +12,7 @@
 
 ### Addition
 
-- @orbit-ui/css is a new package which basically contains the fonts and the CSS to bootstrap an app using Orbit.
+- @orbit-ui/css is a new package which contains ShareGate font and the CSS to bootstrap an app for Orbit.
 - @orbit-ui/components and @sharegate/orbit-ui oackages are also new.
 
 > The [installation instructions](https://orbit.sharegate.design/) have been updated to reflect all these changes. Please have a look.
