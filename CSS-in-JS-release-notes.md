@@ -141,7 +141,7 @@ Here's a quick example:
 </Div>
 ```
 
-Furthermore, all Orbit components are now responsive by default!
+👉 AND, all Orbit components are now responsive by default!
 
 ### Layout components
 
