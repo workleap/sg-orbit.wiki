@@ -162,7 +162,6 @@ import { createTheme } from "@sharegate/orbit-ui";
 
 const SpaceTheme = createTheme({
    name: "space-theme",
-   boxShadows: { ... },
    colors: {
         white: "#FFF",
         black: "#000",
