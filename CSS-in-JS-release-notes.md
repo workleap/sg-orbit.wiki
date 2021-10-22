@@ -76,11 +76,11 @@ Sorry if this is all confusing, here's a TLDR of what you should do in your proj
 
 ### Paragraph
 
-* The `<P>` component is not an alias for `<Paragraph>` anymore. It's now the equivalent of a native HTML P element. Do not use `<P>` as a `<Paragraph>` alias anymore.
+* The `<P>` component is not an alias for `<Paragraph>` anymore. It's now the equivalent of a native HTML P element.
 
 ### Accordion
 
-* The `<Accordion>` component now accept an `<Heading>` component instead of an `<Header>` component. Provide either a `<H1>`, `<H2>`, `<H3>`, `<H4>`, `<H5>` or `<H6>` components to an `<Accordion>` component.
+* The `<Accordion>` component now accept an `<Heading>` component instead of an `<Header>` component. Provide either a `<H1>`, `<H2>`, `<H3>`, `<H4>`, `<H5>` or `<H6>` components to `<Accordion>`.
 
 ### Heading
 
