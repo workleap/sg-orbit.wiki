@@ -227,7 +227,7 @@ return (
 
 Of course, using the theme object like this is totally optional.
 
-For more information about theming, have a look at the [theming documentation](https://orbit.sharegate.design/?path=/story/styled-system--page#theming).
+For more information about theming, have a look at the [theme documentation](https://orbit.sharegate.design/?path=/story/styled-system--page#theme).
 
 ### CSS Normalize
 
