@@ -149,11 +149,11 @@ To enable the styling of native HTML elements we added a new set of Orbit compon
 * `<Span>`
 * `<Table>`
 
-You can find the styled system documentation [HERE].
+You can find the styled system documentation [here](https://orbit.sharegate.design/?path=/docs/styled-system--page).
 
 #### Theming
 
-Instead of harcoding the foundation values in Orbit our new approach is to get Orbit foundation values from the app. To do so, we introduced [a concept of theme object](https://orbit.sharegate.design/?path=/docs/styled-system2--page#theme).
+Instead of harcoding the foundation values in Orbit our new approach is to get Orbit foundation values from the app. To do so, we introduced [a concept of theme object](https://orbit.sharegate.design/?path=/docs/styled-system--page#theme).
 
 A theme object must extends the `OrbitTheme` TypeScript type. You can define your own theme or use a theme provided by Orbit.
 
