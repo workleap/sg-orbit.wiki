@@ -14,6 +14,8 @@
 
 > The purpose of `@orbit-ui/tachyons` is to help apps progressively migrate from Tachyons to CSS in JS. The package includes Orbit legacy customized version of the Tachyons atomic CSS library and Orbit legacy CSS normalize. For more information, please have a look at the at [the package documentation](https://github.com/gsoft-inc/sg-orbit-tachyons).
 
+> A prior version of Orbit docs with documentation for Orbit Tachyons customization is still available [here](https://612943aef6c8f30007a0f3e0--sg-orbit.netlify.app/).
+
 ### Additions
 
 * `@orbit-ui/css` is a new package which contains ShareGate font and some CSS to bootstrap an app with Orbit.
