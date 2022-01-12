@@ -30,7 +30,6 @@ When in a narrow container a Message button could overflow it's parent, this is 
 
 When a button text had more than one word in it an overflow could happen, Message CSS has been rewritten in order to prevent this and behave in a graceful way when in a narrow container.
 
-
 ### ButtonGroup
 
 ButtonGroup items were expanding in height instead of wrapping when in a narrow container, this is fixed.
@@ -38,10 +37,6 @@ ButtonGroup items were expanding in height instead of wrapping when in a narrow 
 ### Headings
 
 The font weight did not matched the Figma designs. Font weight has been bumped to 600 except in Accordion as 600 is too much.
-
-### Tabs
-
-It wasn't obvious enough that a tab was hovered, on hover a Tab shows a different border color.
 
 ### Doc
 
@@ -60,3 +55,9 @@ DialogTrigger/ModalTrigger and PopoverTrigger do not close anymore on "esc" keyd
 ### useId
 
 The implemention of the `useId` hook have been rewritten to use a customm implementation instead of using "@reach/auto-id". The new implementation doesn't trigger a re-render. This is a fine as long as we we don't support SSR. Ultimately we will use React 18 `useId` hook anyway.
+
+### Tabs
+
+When one or many tabs overflows the Tab component will collapse the overflowing tabs.
+
+It wasn't obvious enough that a tab was hovered, on hover a Tab shows a different border color.
