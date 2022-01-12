@@ -16,11 +16,36 @@ Remove the `close` function from Disclosure, DialogTrigger/ModalTrigger and Popo
 
 ### Dialog
 
-The first time a dialog was opened after a full refresh it was closing instantly, causing an unwanted flicker. It's not fixed.
+- The first time a dialog was opened after a full refresh it was closing instantly, causing an unwanted flicker. It's now fixed.
+
+- The Heading had a margin-bottom pushing the next element too far, it has been fixed.
 
 ### Popup
 
-Popup components (Menu, Select, Popver, etc..) are not listening anymore to dom events when they are not open.
+Popup components (Menu, Select, Popover, etc..) are not listening anymore to dom events when they are not open.
+
+### Message
+
+When in a narrow container a Message button could overflow it's parent, this is now fixed.
+
+When a button text had more than one word in it an overflow could happen, Message CSS has been rewritten in order to prevent this and behave in a graceful way when in a narrow container.
+
+
+### ButtonGroup
+
+ButtonGroup items were expanding in height instead of wrapping when in a narrow container, this is fixed.
+
+### Headings
+
+The font weight did not matched the Figma designs. Font weight has been bumped to 600 except in Accordion as 600 is too much.
+
+### Tabs
+
+It wasn't obvious enough that a tab was hovered, on hover a Tab shows a different border color.
+
+### Doc
+
+Some background color tokens variables names were wrong, this has been fixed.
 
 ## What's new?
 
