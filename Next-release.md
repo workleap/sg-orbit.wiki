@@ -16,6 +16,7 @@
 
 - New Border radii aliases (pill, rounded, circular). It is highly recommended to update your base code to use these as much as possible.
 - Focus contrast in darkmode has been revised.
+- getColorSchemeClassName is now adding a class that only represents the color-scheme without the `themeName` e.g. `.o-ui-light | .o-ui-dark`.
 
 ## Bug fixes
 
