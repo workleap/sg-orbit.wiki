@@ -23,4 +23,4 @@
 - Alignment of Popover X button has been updated.
 - Box sizing on buttons in certain situations was not applied correctly. This has been fixed.
 - Orbit browser support is now aligned with @sharegate/browserslist-config-recommended.
-
+- Various documentation sample updates.
