@@ -4,6 +4,23 @@
 
 - Font-Size subheadline and headline are now 10 and 11
 
+### Badge
+
+- Badge colour has been changed to alias-accent.
+
+### Documentation
+
+- Tokens are now documented in a single page for ease of use. Some documentation pages have been deleted.
+
 ## Addons
 
 - New Border radii aliases (pill, rounded, circular). It is highly recommended to update your base code to use these as much as possible.
+- Focus contrast in darkmode has been revised.
+
+## Bug fixes
+
+- Image component was not .75 opacity in dark mode due to a regression. This has been fixed.
+- Alignment of Popover X button has been updated.
+- Box sizing on buttons in certain situations was not applied correctly. This has been fixed.
+- Orbit browser support is now aligned with @sharegate/browserslist-config-recommended.
+
