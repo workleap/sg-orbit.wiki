@@ -21,6 +21,7 @@
 ## Bug fixes
 
 - Image component was not .75 opacity in dark mode due to a regression. This has been fixed.
+- TrapFocus was triggering an error on pages with multiple Popovers, when trying to open one after another. This has been fixed.
 - Alignment of Popover X button has been updated.
 - Box sizing on buttons in certain situations was not applied correctly. This has been fixed.
 - Orbit browser support is now aligned with @sharegate/browserslist-config-recommended.
