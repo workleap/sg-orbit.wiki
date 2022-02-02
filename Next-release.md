@@ -2,7 +2,7 @@
 
 ### Tokens
 
-- Font-Size subheadline and headline are now 10 and 11
+- Font-Size subheadline and headline are now 10 and 11.
 
 ### Badge
 
@@ -17,6 +17,8 @@
 - New Border radii aliases (pill, rounded, circular). It is highly recommended to update your base code to use these as much as possible.
 - Focus contrast in darkmode has been revised.
 - getColorSchemeClassName is now adding a class that only represents the color-scheme without the `themeName` e.g. `.o-ui-light | .o-ui-dark`.
+- Motion tokens are now available in the Token page.
+- Some components(Message, Alert, Modal) were not using the right Button variant according to the Button usages rules, this has been fixed.
 
 ## Bug fixes
 
@@ -26,3 +28,5 @@
 - Box sizing on buttons in certain situations was not applied correctly. This has been fixed.
 - Orbit browser support is now aligned with @sharegate/browserslist-config-recommended.
 - Various documentation sample updates.
+- Some fixes that aims at a better support for mobile in documentation.
+- When focused a menu item style has been improved.
