@@ -14,7 +14,7 @@
 
 ### Normalize
 
-- Normalizing CSS is now made on a component level, except for box-sizing, this will need a way to normalize CSS on your end. [HTML Orbit components]() are not normalized and need to be addressed in your code base.
+- [HTML Orbit components]() are not normalized and need to be addressed in your code base. Normalizing CSS is now made on a component level, except for box-sizing. 
 
 ## Addons
 
