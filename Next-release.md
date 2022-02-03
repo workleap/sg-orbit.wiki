@@ -12,6 +12,10 @@
 
 - Tokens are now documented in a single page for ease of use. Some documentation pages have been deleted.
 
+### Normalize
+
+- Normalizing CSS is now made on a component level, except for box-sizing, this will need a way to normalize CSS on your end. [HTML Orbit components]() are not normalized and need to be addressed in your code base.
+
 ## Addons
 
 - New Border radii aliases (pill, rounded, circular). It is highly recommended to update your base code to use these as much as possible.
