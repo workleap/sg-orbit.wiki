@@ -2,7 +2,6 @@
 
 - Tag should have rounded corner (like a button) #859
 - Button and Tag font and icon sizer are now the same whether you are using a small or medium button.
-- Form spacing is now using gap instead of margin-bottom to help with the responsiveness, this can lead to breaking changes although trivial, when using a nested form element in Forms (a form field inside a div / other DOM element).
 
 ## Bug fixes
 
