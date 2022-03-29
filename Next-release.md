@@ -4,3 +4,4 @@
 
 ## Bug fixes
 
+- Bordered Accordion is broken on Safari based browsers #912
