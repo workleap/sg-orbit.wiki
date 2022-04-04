@@ -1,6 +1,7 @@
 ## Addons
 
 - An Image src prop should accept responsive value as well as a SVGImage. #921
+- Removed the dependancy on the @svgr/webpack babel plugin to load icons
 
 ## Bug fixes
 
