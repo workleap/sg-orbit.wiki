@@ -1,6 +1,6 @@
 ## Addons
 
-- An Image src prop should accept responsive value as well as a SVGImage.
+- An Image src prop should accept responsive value as well as a SVGImage. #921
 
 ## Bug fixes
 
