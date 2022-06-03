@@ -1,9 +1,12 @@
+## Addon
+
+- Checked and hovered Tiles styles were too similar. The checkmark does not appears on hover anymore.
+
 ## Bug Fix
 
-- Fixed a bug where the modal Image example was not showing. #943
-- Fixed a bug where the modal Image example copy was not matching the image. #949
-- Updated TT Interphase font location to play better with NextJS. #951
+- For accessibility reasons `outline: transparent` should be preferred as opposed to `outline: none` when removing an element outline. This has been fixed in our components CSS.
+- WAI-ARIA Authoring Practices have been moved, rendering many links in our documentation invalid. This has been fixed.
 
-- Doc reorganization
-- Lozenge should be lowercase by default. #963
-- Updated the Lozenge default font-weight.
+## Documentation
+- Guidelines documentation has been added to Message
+- Guidelines documentation has been added to Button
