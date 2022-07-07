@@ -1,9 +1,7 @@
 ## Addon
 
+- #976 Refactor CSS in order to be able to easily override some CSS properties when needed. #976
 
 ## Bug Fix
 
-- #993 Tile is not using the Interphase font.
-- #990 AvatarGroup shows incoherant avartar text alignment
-
-## Documentation
+- #1003 - Checkbox Zindex clashes with Dialog underlay
