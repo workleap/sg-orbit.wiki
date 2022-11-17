@@ -1,11 +1,11 @@
 ## Breaking
 
-- Dropped support for React <=17
-
 ## Addon
 
-- Added Star and StarOutline icons
-- Added support for React 18
+- Added Alert icon.
+- Negative variant of Message component is now using the AlertIcon.
+- Negative variant of Alert component is now using the AlertIcon.
 
 ## Bug Fix
 
+- Converted many chromatic tests to CSF.
