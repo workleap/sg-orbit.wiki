@@ -1,7 +1,7 @@
 ## Breaking
 
 - `bg-alias-default` token has been removed, it has been replaced by `bg-alias-surface` to acknowledge the design update. You can use `bg-alias-surface` on your app `body/html` element before implementing the new design.
-- Reduced the number of shadow tokens from 4 to 2. This will simplify the process of applying shadows to your components, while having no reduction in visual impact.
+- Reduced the number of shadow tokens from 4 to 2. This will simplify the process of applying shadows to your components, while having no reduction in visual impact. `--o-ui-bs-alias-lifted` is used for anything above the app's background level, and `--o-ui-bs-alias-floating` is used for anything that is over other content.
 
 ## Addon
 
