@@ -21,7 +21,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 
 ## Bug Fix
 
-- We don't introduce bugs, who am I kidding.
+- We don't introduce bugs, who am I kidding. This release is not fixing any bugs.
 
 ### Migration path
 
