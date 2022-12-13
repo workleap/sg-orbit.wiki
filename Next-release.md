@@ -25,6 +25,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 
 ### Migration path
 
+- While migrating to the finalized version of our new design, use the LegacyTheme.
 - Replace all usages of the `bg-alias-default` token to `bg-alias-surface`.
 - If you are using box shadows tokens in your app, we simplified them if something is floating on the page (Modal, Popover) use `floating`, otherwise use `lifted`. Here's the old mapping in case you are not using the named shadows.
  
