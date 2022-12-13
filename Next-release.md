@@ -26,7 +26,6 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 ### Migration path
 
 - Replace all usages of the `bg-alias-default` token to `bg-alias-surface`.
-- Your app body is most likely using `bg-alias-default` replace it with `bg-alias-surface`, this is a temporary step as eventually your app should use `bg-alias-body` which is a light gray colour.
 - If you are using box shadows tokens in your app, we simplified them if something is floating on the page (Modal, Popover) use `floating`, otherwise use `lifted`. Here's the old mapping in case you are not using the named shadows.
  
 ![image](https://user-images.githubusercontent.com/361632/207416090-bf8fee5e-0ff1-4a52-a0de-dfd5ae0cdccd.png)
