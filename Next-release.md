@@ -1,11 +1,21 @@
 ## Breaking
 
-- `bg-alias-default` token has been removed, it has been replaced by `bg-alias-surface` to acknowledge the new design. You can use `bg-alias-surface` on your app body before implementing the new design.
+- `bg-alias-default` token has been removed, it has been replaced by `bg-alias-surface` to acknowledge the design update. You can use `bg-alias-surface` on your app `body/html` element before implementing the new design.
+- Reduced the number of shadow tokens from 4 to 2. This will simplify the process of applying shadows to your components, while having no reduction in visual impact.
 
 ## Addon
 
 - `bg-alias-surface` token has been added, this background colour should be used on anything that is one layer above the page body.
 - `bg-alias-body` token has been added, this background colour should only be used on the body, html tag of an app.
+- Added a theme Selector in Storybook to easily switch between different themes, allowing you to preview how your components will look with different colour schemes.
+- Added a LegacyTheme to help you with the transition to the design update. This theme will allow you to continue using the old look and feel until you are ready to switch to the new one.
+- Added a `bg-alias-underlay` token which allows you to specify a background-color for the underlay of an element.
+- Modified the `b-alias-accent` token value to a darker shade of purple (`purple-4` => `purple-6`).
+- Accordion box shadow has been modified to match the new look and feel of the theme.
+- Added shadow to default card it now has a box shadow by default.
+- Added a variant `outline` to the card component use on the card component to create cards with an outline style, which is ideal for use in sections.
+- Increased tab underline from 2px to 4px, providing a more prominent visual indication of the active tab.
+- The look of the tile component has been updated to match the new theme.
 
 ## Bug Fix
 
