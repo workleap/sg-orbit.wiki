@@ -12,7 +12,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 - Added a theme Selector in Storybook to easily switch between different themes, allowing you to preview how your components will look with different colour schemes.
 - Added a LegacyTheme to help you with the transition to the design update. This theme will allow you to continue using the old look and feel until you are ready to switch to the new one.
 - `bg-alias-underlay` token has been added which allows you to specify a background-color for the underlay of an element.
-- Modified the `b-alias-accent` token value to a darker shade of purple (`purple-4` => `purple-6`).
+- `b-alias-accent` token value has been modified to a darker shade of purple (`purple-4` => `purple-6`).
 - Accordion box shadow has been modified to match the new look and feel of the theme.
 - Added shadow to default card it now has a box shadow by default.
 - Added a variant `outline` to the card component use on the card component to create cards with an outline style, which is ideal for use in sections.
