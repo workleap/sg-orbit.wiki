@@ -5,7 +5,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 - `bg-alias-default` token has been removed, it has been replaced by `bg-alias-surface` to acknowledge the design update. You can use `bg-alias-surface` on your app `body/html` element before implementing the new design.
 - Reduced the number of shadow tokens from 4 to 2. This will simplify the process of applying shadows to your components, while having no reduction in visual impact. `--o-ui-bs-alias-lifted` is used for anything above the app's background level, and `--o-ui-bs-alias-floating` is used for anything that is over other content.
 
-## Addon
+## Other Changes
 
 - `bg-alias-surface` token has been added, this background colour should be used on anything that is one layer above the page body.
 - `bg-alias-body` token has been added, this background colour should only be used on the body, html tag of an app.
@@ -16,6 +16,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 - Added a variant `outline` to the card component use on the card component to create cards with an outline style, which is ideal for use in sections.
 - Increased tab underline from 2px to 4px, providing a more prominent visual indication of the active tab.
 - The look of the tile component has been updated to match the new theme.
+- The close button on popover has been moved slightly since the border radius changed.
 
 ## Bug Fix
 
