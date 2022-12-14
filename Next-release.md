@@ -4,7 +4,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 
 - `bg-alias-default` token has been removed, it has been replaced by `bg-alias-surface` to acknowledge the design update. You can use `bg-alias-surface` on your app `body/html` element before implementing the new design.
 - Reduced the number of shadow tokens from 4 to 2. This will simplify the process of applying shadows to your components, while having no reduction in visual impact. `--o-ui-bs-alias-lifted` is used for anything above the app's background level, and `--o-ui-bs-alias-floating` is used for anything that is over other content.
-- border radius `rounded` has been removed, use the value 2 instead. 
+- border radius `rounded` has been removed, use the value `2` instead. 
     - `borderRadius="rounded"` becomes `borderRadius={2}`
     - `border-radius: var(--o-ui-br-rounded);`  becomes  `border-radius: var(--o-ui-br-2);`
 
