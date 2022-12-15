@@ -7,6 +7,7 @@ This release is the phase 1 of the redesign. It introduces the required stepping
 - border radius `rounded` has been removed, use the value `2` instead. 
     - `borderRadius="rounded"` becomes `borderRadius={2}`
     - `border-radius: var(--o-ui-br-rounded);`  becomes  `border-radius: var(--o-ui-br-2);`
+- The `Card` component visually changed drastically, so this could be considered breaking. If you want the same look as before, add `variant="outline"` to the card.
 
 ## Other Changes
 
