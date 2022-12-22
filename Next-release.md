@@ -1,5 +1,7 @@
 ## Breaking
 
+- Two tokens have been removed: border `alias-accent` and border `alias-accent-hover`, as they have no use in our design and were holding us back to have a great alias-accent-active color.
+
 ## Other Changes
 
 - Secondary button border is now using `mid-break` instead of `high-break`.
