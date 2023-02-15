@@ -9,7 +9,7 @@
 
 - Introducing minor icons, these are icons that takes less space visually within the same icon frame.
 - Tile component is now using a bigger checkmark when selected.
-- Introducing new icons: BurgerMajorIcon, ChevronUpDownMajorIcon, DotMajorIcon, DuplicateMajorIcon, ExternalLinkMajorIcon, ExternalLinkMinorIcon, GrabMajorIcon, HomeMajorIcon, PadlockLockedMajorIcon, PadlockUnlockedMajorIcon, PlaceholderMajorIcon, PlaceholderMinorIcon, RevertMajorIcon, SigninMajorIcon, UserMajorIconUserMinorIcon, FolderCrossMajor
+- Introducing new icons: BurgerMajorIcon / ChevronUpDownMajorIcon / DotMajorIcon / DuplicateMajorIcon / ExternalLinkMajorIcon / ExternalLinkMinorIcon / GrabMajorIcon / HomeMajorIcon / PadlockLockedMajorIcon / PadlockUnlockedMajorIcon / PlaceholderMajorIcon / PlaceholderMinorIcon / RevertMajorIcon / SigninMajorIcon / UserMajorIconUserMinorIcon / FolderCrossMajor
 
 ## Bug Fix
  
