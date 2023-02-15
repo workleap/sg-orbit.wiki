@@ -1,6 +1,6 @@
 ## Breaking
 
-- Icon doesn't support sizes anymore except `inherit`.
+- Icon doesn't support sizes anymore except `inherit`. All instances of icons should be 20x20. When used outside of Orbit components, you are responsible of the spacing.
 - Icon have been renamed with Major and Minor suffix. e.g. AddIcon is now AddMajorIcon.
 - Removed icons : CaretIcon / CheckCircleIcon / ClearFilter / DashIcon / EmailReminderIcon / FlagIcon / PrinterIcon / SlashIcon / UserRemoveIcon
 - IconLink has no notion of size anymore.
