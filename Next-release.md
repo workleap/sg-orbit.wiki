@@ -7,6 +7,22 @@
 ## Other Changes
 
 - Introducing minor icons, these are icons that takes less space visually within the same icon frame.
+- Introducing new icons : 
+
+BurgerMajorIcon
+ChevronUpDownMajorIcon
+DotMajorIcon
+DuplicateMajorIcon
+ExternalLinkMajorIconExternalLinkMinorIcon
+GrabMajorIcon
+HomeMajorIcon
+PadlockLockedMajorIcon
+PadlockUnlockedMajorIcon
+PlaceholderMajorIconPlaceholderMinorIcon
+RevertMajorIcon
+SigninMajorIcon
+UserMajorIconUserMinorIcon
+FolderCrossMajor
 
 ## Bug Fix
 
