@@ -10,6 +10,4 @@
 - Introducing new icons : BurgerMajorIcon, ChevronUpDownMajorIcon, DotMajorIcon, DuplicateMajorIcon, ExternalLinkMajorIconExternalLinkMinorIcon, GrabMajorIcon, HomeMajorIcon, PadlockLockedMajorIcon, PadlockUnlockedMajorIcon, PlaceholderMajorIconPlaceholderMinorIcon, RevertMajorIcon, SigninMajorIcon, UserMajorIconUserMinorIcon, FolderCrossMajor
 
 ## Bug Fix
-
-- Documentation of the background token `alias-accent-transparent-hover` had a typo in it's HEX value, we fixed it.
  
