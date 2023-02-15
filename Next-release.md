@@ -3,7 +3,7 @@
 - Icon doesn't support sizes anymore except `inherit`.
 - Icon have been renamed with Major and Minor suffix. e.g. AddIcon is now AddMajorIcon.
 - Removed icons : CaretIcon / CheckCircleIcon / ClearFilter / DashIcon / EmailReminderIcon / FlagIcon / PrinterIcon / SlashIcon / UserRemoveIcon
-- IconLink has no size anymore.
+- IconLink has no notion of size anymore.
 
 ## Other Changes
 
