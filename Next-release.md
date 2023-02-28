@@ -2,7 +2,7 @@
 
 
 ## Other Changes
-
+- The documentation is now using Space themed icons.
 
 ## Bug Fix
 
