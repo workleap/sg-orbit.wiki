@@ -1,9 +1,7 @@
-## Bug Fixes
+## Breaking Changes
 
-- Cards image on mobile overflows - https://github.com/gsoft-inc/sg-orbit/issues/1149
-- Disabled Button should not have pressed state - https://github.com/gsoft-inc/sg-orbit/issues/1144
-- DatePicker Input is not wide enough clashing with password managers - https://github.com/gsoft-inc/sg-orbit/issues/953
-- Some icons still had fill values - this has been fixed.
+- Icon component lost it's size property completely. TextLink was dependant on it, a new strategy was developed to make icon work in TextLink component.
 
-## Other Changes
-- The documentation is now using Space themed icons.
+## Updates
+
+- Different icon related spacing UI updates.
